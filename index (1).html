@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cloudscape Travel – Tà Xùa 3N2Đ</title>
+<meta name="claude:search" content="Bilingual (Vietnamese/English) travel website for Cloudscape Travel’s 3-day 2-night Tà Xùa cloud-hunting tour from Huế. Browse destinations, a timeline itinerary with photos, stay and dining, pricing, gallery, travel guide and send a booking request. Green and gold, like a mountain tour operator site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0e6;--sf:#fffdf7;--tx:#18271e;--mu:#56655c;--g:#14532d;--au:#e9a817;--ln:#ddd8c6;--hd:rgba(243,240,230,.94);--ph:#fff4d1;--cr:#f1ead6;--cr2:#ece3ca;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1913;--sf:#16261d;--tx:#eaf1ec;--mu:#a1b1a7;--g:#86d9a4;--ln:#29392f;--hd:rgba(14,25,19,.92);--ph:#3b3310;--cr:#1b2c22;--cr2:#203328}}
+:root[data-theme="dark"]{--bg:#0e1913;--sf:#16261d;--tx:#eaf1ec;--mu:#a1b1a7;--g:#86d9a4;--ln:#29392f;--hd:rgba(14,25,19,.92);--ph:#3b3310;--cr:#1b2c22;--cr2:#203328}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 'Be Vietnam Pro',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:60}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em;color:var(--g)}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px}
+img{max-width:100%;display:block}a{color:inherit}
+.w{max-width:1100px;margin:auto;padding:0 20px}section{padding:84px 0}
+.eb{font:600 12px 'Be Vietnam Pro';letter-spacing:.14em;text-transform:uppercase;color:var(--au);margin:0 0 8px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--hd);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+.nav{display:flex;align-items:center;gap:16px;height:64px}
+.nav img{height:46px;width:46px;object-fit:contain}.brand{font:700 17px Fraunces,serif;color:var(--g);text-decoration:none;display:flex;gap:10px;align-items:center;margin-right:auto}
+.nav nav{display:flex;gap:15px}.nav nav a{text-decoration:none;font-size:13.5px;font-weight:500;color:var(--mu);white-space:nowrap}.nav nav a:hover{color:var(--g)}
+.lang{display:flex;border:1px solid var(--g);border-radius:99px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--g);font:600 13px inherit;padding:6px 12px;cursor:pointer}.lang button[aria-pressed=true]{background:var(--g);color:var(--bg)}
+.burger{display:none;background:none;border:1px solid var(--ln);border-radius:8px;color:var(--tx);font-size:20px;padding:4px 10px}
+.btn{display:inline-block;background:var(--au);color:#1d2b22;font:600 15px inherit;border:0;border-radius:99px;padding:13px 26px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn.o{background:none;color:#fff;border:1.5px solid #fff}
+:focus-visible{outline:3px solid var(--au);outline-offset:2px}
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:92vh;display:flex;align-items:flex-end;color:#fff;padding:120px 0 72px;background:#0d2a1a center 40%/cover no-repeat}
+.hero .hv{position:absolute;inset:0;width:100%;height:100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,30,18,.30),rgba(8,30,18,.55) 55%,rgba(8,30,18,.86))}
+.hero .w{position:relative;z-index:2}
+.hero h1{color:#fff;font-size:clamp(36px,7vw,72px);max-width:14em}.hero .sl{font:italic 500 clamp(18px,2.4vw,26px) Fraunces,serif;color:var(--au);margin:0 0 14px}
+.hero p{max-width:40em;font-size:17px}.hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .need{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11.5px;background:rgba(0,0,0,.45);color:#fff;border:1px dashed var(--au);border-radius:99px;padding:4px 12px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;font-size:14px}.facts b{display:block;font-size:20px;font-family:Fraunces,serif}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:16px;overflow:hidden;transition:transform .25s,box-shadow .25s}.card .b{padding:18px 20px}.card p{margin:0;color:var(--mu);font-size:15px}
+.dc:hover,.dn:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,60,35,.14)}
+.split{display:grid;gap:40px;grid-template-columns:1.1fr 1fr;align-items:center}
+.logo-card{background:#fff;border-radius:22px;padding:34px;border:1px solid var(--ln);box-shadow:0 16px 40px rgba(20,60,35,.10);max-width:420px;justify-self:center}
+.logo-card img{width:100%;aspect-ratio:1;object-fit:contain}
+/* figures */
+.fig{position:relative;margin:0;border-radius:14px;overflow:hidden;background:var(--cr)}
+.fig img{width:100%;aspect-ratio:var(--ar,4/3);object-fit:cover;object-position:var(--op,center);transition:transform .6s;cursor:zoom-in}
+.fig:hover img{transform:scale(1.045)}
+.fig figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:12px;line-height:1.35;color:#fff;background:linear-gradient(0deg,rgba(6,20,12,.78),transparent);pointer-events:none}
+.fig .tg{position:absolute;top:8px;left:8px;font-size:10.5px;font-weight:600;background:rgba(255,253,247,.92);color:#14532d;border-radius:99px;padding:2px 9px}
+.fig.nf{display:grid;place-items:center;text-align:center;padding:12px;aspect-ratio:var(--ar,4/3);border:1px dashed var(--au);color:var(--mu);background:repeating-linear-gradient(135deg,var(--cr),var(--cr) 10px,var(--cr2) 10px,var(--cr2) 20px)}
+.fig.nf svg{width:30px;height:30px;margin:0 auto 4px;opacity:.55;color:var(--g)}
+.fig.nf b{display:block;font:600 13px/1.3 'Be Vietnam Pro',sans-serif;color:var(--g)}.fig.nf small{display:block;font-size:11px;margin-top:3px}
+.dc .fig{border-radius:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 28px}.tabs button{border:1px solid var(--g);background:none;color:var(--g);border-radius:99px;padding:8px 16px;font:500 14px inherit;cursor:pointer}.tabs button[aria-selected=true]{background:var(--g);color:var(--bg)}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--au)}.tl li{position:relative;padding:0 0 28px 18px}.tl li:before{content:"";position:absolute;left:-30px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--au);border:2px solid var(--bg)}
+.tl time{font-weight:600;color:var(--g);font-size:14px}.tl b{display:block}.tl small{color:var(--mu);font-size:14px}
+.ri{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.ri .fig{flex:0 1 250px;min-width:150px}
+.pr{display:grid;gap:30px;grid-template-columns:1.2fr 1fr}table{width:100%;border-collapse:collapse;font-size:15px}td{padding:9px 0;border-bottom:1px solid var(--ln)}td:last-child{text-align:right;white-space:nowrap}
+.tot{background:var(--g);color:var(--bg);border-radius:14px;padding:26px}.tot big{display:block;font:700 40px Fraunces,serif;color:var(--au)}.tot p{margin:.4em 0;font-size:14px}
+ul.ck{padding-left:20px;margin:8px 0}ul.ck li{margin:5px 0}
+.ph{background:var(--ph);border:1px dashed var(--au);border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}
+/* stay & dining */
+.stay{display:grid;gap:36px;grid-template-columns:1fr 1.15fr;align-items:start}
+.sg{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.dgrid{display:grid;align-items:start;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:26px}
+.dn .b{padding:18px 20px 20px}.dn .tm{font-size:12.5px;font-weight:600;color:var(--au);letter-spacing:.04em;text-transform:uppercase;margin:0 0 4px}
+.dn.wd{grid-column:1/-1}
+.dph{display:grid;gap:8px;padding:8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.dn.wd .dph{grid-template-columns:1.2fr 1.2fr 1.1fr;grid-auto-rows:260px}.dn.wd .dph>:nth-child(3) img{object-fit:contain;background:#222b25}.dn.wd .dph>:nth-child(3){grid-row:span 2}.dn.wd .dph .fig{aspect-ratio:auto;min-height:0;height:100%}.dn.wd .dph .fig img{height:100%;aspect-ratio:auto}
+.dn.gb .dph>*{grid-column:1/-1}.dn.q .dph{grid-template-columns:1fr 1fr}
+.dn h3{margin-bottom:.3em}.mn{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}.mn li{font-size:13px;background:var(--cr);border-radius:99px;padding:3px 11px;color:var(--tx)}
+.dn .nt{font-size:13px;color:var(--mu);margin:10px 0 0;font-style:italic}
+.gal{columns:3 220px;gap:12px}.gal .fig{margin-bottom:12px;break-inside:avoid}.gal .fig img{aspect-ratio:auto}
+.gal .em{column-span:all;text-align:center}
+dialog{border:0;background:none;max-width:92vw;padding:0}dialog::backdrop{background:rgba(0,0,0,.85)}dialog img{max-height:90vh;border-radius:8px}
+form{display:grid;gap:14px}label{font-size:14px;font-weight:500;display:grid;gap:5px}
+input,textarea{font:inherit;padding:11px 13px;border:1px solid var(--ln);border-radius:10px;background:var(--sf);color:var(--tx);width:100%}
+.two{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+footer{padding:30px 0;text-align:center;color:var(--mu);font-size:14px;border-top:1px solid var(--ln)}
+@media(max-width:1040px){.nav nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:14px 20px;border-bottom:1px solid var(--ln)}.nav nav.open{display:flex}.burger{display:block}}
+@media(max-width:860px){.split,.pr,.two,.stay{grid-template-columns:1fr}section{padding:60px 0}.dn.wd .dph{grid-template-columns:1fr 1fr}.dn.wd .dph>:nth-child(3){grid-row:auto}.hero{min-height:86vh}.hero .need{left:16px;right:auto;bottom:10px}}
+@media(max-width:480px){.dn.wd .dph{grid-template-columns:1fr}.ri .fig{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fig img,.card,.btn{transition:none}}
+.dn.ap{grid-column:1/-1}
+.dn.ap .dph{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.dn.gb{grid-column:1/-1}
+.dn.gb .dph{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.dn.gb .dph>*{grid-column:auto}
+.dn.gb .dph>:nth-child(4) img{object-fit:contain;background:#f1ead3}
+.dn.hb{grid-column:1/-1}
+.dn.hb .dph{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+#v-dr .dph>:nth-child(3) img{object-fit:contain;background:#141414}
+
+/* ===== layout refresh ===== */
+section{padding:72px 0}
+main>section:nth-of-type(odd):not(.hero){background:var(--sf)}
+section h2{margin-bottom:.35em}section h2:after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--au);margin-top:12px}
+.lead{max-width:44em;color:var(--mu);margin:0 0 30px}
+.hero{min-height:80vh}
+.nav{gap:13px}.nav nav{gap:13px}.nav nav a{font-size:13px}
+@media(max-width:1180px){.nav nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:14px 20px;border-bottom:1px solid var(--ln)}.nav nav.open{display:flex}.burger{display:block}}
+/* overview */
+.ovg{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+.ovc .fig{border-radius:0}.ovc .fig figcaption,.ft .fig figcaption{display:none}
+.ovc .tm{font-size:12.5px;font-weight:600;color:var(--au);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.ovc h3{margin-bottom:.25em}
+.bk{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:28px;background:var(--g);color:#fff;border-radius:16px;padding:26px 30px}
+.bk h3{color:#fff;margin:0 0 4px}.bk p{margin:0;color:rgba(255,255,255,.85);max-width:30em;font-size:15px}
+.bkc{display:flex;gap:12px 26px;flex-wrap:wrap;align-items:center}
+.bkc a:not(.btn),.bkc span{text-decoration:none;font-weight:600;font-size:15px;display:block;line-height:1.35}.bkc small{display:block;font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--au)}
+/* itinerary timeline */
+.tl{padding:0;border:0;position:relative}.tl:before{content:"";position:absolute;left:135px;top:8px;bottom:8px;width:2px;background:var(--au);opacity:.7}
+.tl li{display:grid;grid-template-columns:118px 1fr;column-gap:36px;padding:0 0 30px}.tl li:last-child{padding-bottom:0}
+.tl li:before{left:129px;top:5px;width:14px;height:14px;border:3px solid var(--bg)}
+main>section:nth-of-type(odd) .tl li:before{border-color:var(--sf)}
+.tl time{text-align:right;font-size:14.5px;padding-top:1px;grid-row:1/span 3}
+.tl li>*:not(time){grid-column:2}.tl b{font-size:17px;line-height:1.35}
+#day>h3{font-size:24px;margin-bottom:26px}
+/* destinations */
+.dgr{display:grid;gap:20px;grid-template-columns:repeat(6,1fr)}
+.dgr .card{grid-column:span 2;display:flex;flex-direction:column}
+.dgr .ft{position:relative;grid-column:span 6;display:block;border:0}.dgr .ft0{grid-column:span 6}
+.dgr .ft .fig{border-radius:0}.dgr .ft .b{position:absolute;left:0;right:0;bottom:0;padding:44px 24px 20px;background:linear-gradient(0deg,rgba(6,20,12,.82),transparent);pointer-events:none}
+.dgr .ft h3{color:#fff;margin:0 0 .2em;font-size:24px}.dgr .ft p{color:rgba(255,255,255,.9);max-width:36em}
+.dgr .card:not(.ft) .fig img{aspect-ratio:16/9}
+/* guide */
+#gd{grid-template-columns:repeat(6,1fr)}#gd .card{grid-column:span 2}#gd .card:nth-child(n+4){grid-column:span 3}
+#gd h3{font-size:19px}
+/* stay & dining */
+.stay{align-items:center}
+.dgrid{gap:20px}
+@media(max-width:860px){section{padding:56px 0}.ovg{grid-template-columns:1fr}.hero{min-height:78vh}.dgr{grid-template-columns:1fr 1fr}.dgr .card,.dgr .ft{grid-column:span 1}.dgr .ft0{grid-column:span 2}.dgr .ft{grid-column:span 2}#gd{grid-template-columns:1fr 1fr}#gd .card,#gd .card:nth-child(n+4){grid-column:span 1}#gd .card:last-child{grid-column:span 2}.bk{padding:22px}}
+@media(max-width:640px){.tl:before{left:5px}.tl li{display:block;padding-left:26px}.tl li:before{left:-1px}.tl time{display:block;text-align:left;margin-bottom:2px}.dgr{grid-template-columns:1fr}.dgr .card,.dgr .ft,.dgr .ft0{grid-column:span 1}.dgr .ft h3{font-size:20px}.dgr .ft .b{padding:34px 16px 14px}#gd{grid-template-columns:1fr}#gd .card,#gd .card:nth-child(n+4),#gd .card:last-child{grid-column:span 1}.bkc{flex-direction:column;align-items:flex-start}.bkc .btn{width:100%;text-align:center}}
+
+/* dining cards: uniform */
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);align-items:stretch;gap:20px;margin-top:24px}
+.dgrid .dn{display:flex;flex-direction:column;grid-column:auto!important}
+.dn>.fig{border-radius:0}.dn>.fig img{aspect-ratio:16/10}
+.dth{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:6px;padding:8px 8px 0}
+.dth .fig{border-radius:8px}.dth .fig img{aspect-ratio:1/1}.dth .fig figcaption,.dth .tg{display:none}
+.dn .b{flex:1}
+@media(max-width:1000px){.dgrid{grid-template-columns:1fr 1fr}.dgrid .dn:last-child{grid-column:1/-1!important}}
+@media(max-width:640px){.dgrid{grid-template-columns:1fr}}
+.pr p.card.b{padding:14px 18px;margin-top:14px}
+@media(max-width:640px){.dgr .ft .fig img{aspect-ratio:4/3!important}}
+.dmap{padding:22px 24px 24px;background:var(--sf)}
+.dmap h3{margin:0 0 12px;font-size:20px}
+.dmap>*{max-width:900px;margin-left:auto;margin-right:auto}
+.dmap iframe{display:block;width:100%;height:300px;border:0;border-radius:12px;background:var(--cr)}
+@media(max-width:640px){.dmap{padding:16px 16px 18px}.dmap iframe{height:240px}}
+.dgr .ft .fw{position:relative}
+.dgr .ft .dmap h3{color:var(--g);font-size:20px;margin:0 auto 12px}
+.dgr{grid-template-columns:repeat(6,1fr)}
+.dgr>.card{grid-column:span 3}.dgr>.ft0{grid-column:span 6}
+.dgr .ft .fig img,.dgr .card:not(.ft) .fig img{aspect-ratio:var(--ar,16/9)}
+@media(max-width:860px){.dgr{grid-template-columns:1fr}.dgr>.card,.dgr>.ft0{grid-column:auto}}
+@media(max-width:640px){.dgr .fig img{aspect-ratio:4/3!important}}
+.dn .dmap h3{margin:0 auto 12px;color:var(--g);font-size:20px}
+.dn .dmap{padding:6px 20px 20px}
+.dmap.flat{background:none;padding:0;margin-top:26px}.dmap.flat h3{margin:0 auto 12px;color:var(--g);font-size:20px}
+.brand{white-space:nowrap}
+.brand,.lang{flex-shrink:0}.nav nav{flex-shrink:0;gap:11px}.nav nav a{font-size:12.5px}.brand{font-size:16px}
+
+/* ===== weather ===== */
+#weather{background:var(--cr)}
+main>section#guide{background:var(--bg)}main>section#gallery{background:var(--sf)}main>section#contact{background:var(--bg)}
+.wxbar{display:flex;justify-content:space-between;align-items:center;gap:14px 20px;flex-wrap:wrap;margin:0 0 20px}
+.wxclock small{display:block;font:600 12px 'Be Vietnam Pro';letter-spacing:.14em;text-transform:uppercase;color:var(--au)}
+.wxclock b{display:block;font-size:17px}.wxclock b::first-letter{text-transform:uppercase}
+.wxact{display:flex;align-items:center;gap:14px;color:var(--mu);font-size:14px}
+.wxact .btn{padding:9px 22px;font-size:14px}.wxact .btn[disabled]{opacity:.65;cursor:wait;transform:none;box-shadow:none}
+#wxBody{display:grid;gap:20px}#wxBody.wxbusy{opacity:.65}
+.wxcur .b{display:grid;grid-template-columns:minmax(240px,1fr) 2fr;gap:24px;align-items:center;padding:24px}
+.wxmain{display:flex;align-items:center;gap:16px}.wxmain h3{margin:0 0 .15em}
+.wxic svg,.wxd svg{display:block}.wxic svg{width:88px;height:88px}
+.wxcond{font-size:18px;color:var(--tx)!important;font-weight:500}
+.wxst{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.wxst>div{background:var(--cr);border-radius:12px;padding:14px 16px}
+.wxst small{display:block;font-size:12.5px;color:var(--mu);letter-spacing:.04em;text-transform:uppercase}
+.wxst b{display:block;font:700 30px/1.2 Fraunces,Georgia,serif;color:var(--g)}
+.wxfc .b{padding:22px 24px 24px}.wxfc h3{margin-bottom:14px}
+.wxdays{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.wxd{background:var(--cr);border-radius:12px;padding:14px 8px;text-align:center;font-size:13.5px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.wxdn b{display:block;font-size:14px}.wxdn b::first-letter{text-transform:uppercase}.wxdn span{color:var(--mu);font-size:12.5px}
+.wxd svg{width:46px;height:46px;margin:6px 0 2px}
+.wxdc{margin:0!important;font-size:12.5px!important;line-height:1.3;min-height:2.6em;color:var(--tx)!important}
+.wxdt{display:flex;gap:8px;align-items:baseline;margin-top:4px}.wxdt strong{font-size:17px;color:var(--g)}.wxdt em{font-style:normal;color:var(--mu)}
+.wxdr{color:#3f86b5;font-size:12px;margin-top:2px}
+.wxload .b,.wxerr .b{display:flex;align-items:center;gap:16px;padding:22px 24px}.wxload p,.wxerr p{margin:0;color:var(--tx)}
+.wxerr svg{width:56px;height:56px;flex:none}
+.wxstale .b{padding:14px 20px}.wxstale svg{width:34px;height:34px}.wxstale{border-color:#d8a39b}
+.wxspin{width:26px;height:26px;border-radius:50%;border:3px solid var(--ln);border-top-color:var(--au);animation:wxs .9s linear infinite;flex:none}
+@keyframes wxs{to{transform:rotate(360deg)}}
+.wxsk{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;padding:0 24px 24px}.wxsk i{height:90px;border-radius:12px;background:var(--cr);animation:wxp 1.4s ease-in-out infinite}
+.wxsk i:nth-child(n+4){display:none}.wxsk{grid-template-columns:repeat(3,1fr)}
+@keyframes wxp{50%{opacity:.45}}
+.wxsrc{margin:18px 0 0;font-size:13px;color:var(--mu)}.wxsrc a{color:var(--g)}
+@media(max-width:860px){.wxcur .b{grid-template-columns:1fr}
+.wxdays{grid-template-columns:1fr;gap:8px}
+.wxd{display:grid;grid-template-columns:78px 46px 1fr auto;grid-template-areas:'dn ic dc dt' 'dn ic dc dr';align-items:center;text-align:left;column-gap:12px;padding:10px 14px}
+.wxd .wxdn{grid-area:dn}.wxd svg{grid-area:ic;margin:0}.wxd .wxdc{grid-area:dc;min-height:0}.wxd .wxdt{grid-area:dt;margin:0;justify-content:flex-end}.wxd .wxdr{grid-area:dr;text-align:right;margin:0}}
+@media(max-width:480px){.wxst b{font-size:22px}.wxst>div{padding:12px 10px}.wxic svg{width:68px;height:68px}.wxd{grid-template-columns:64px 40px 1fr auto}.wxd svg{width:40px;height:40px}.wxcur .b,.wxfc .b{padding:18px 16px}}
+@media(prefers-reduced-motion:reduce){.wxspin,.wxsk i{animation:none}}
+
+/* ===== cloud hunting guide ===== */
+:root{--mi:#e8f0f3;--mi2:#d3e3ea;--bl:#2f6f9a;--blb:#e3f0f8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--mi:#12262e;--mi2:#183440;--bl:#8cc7ea;--blb:#17323f}}
+:root[data-theme="dark"]{--mi:#12262e;--mi2:#183440;--bl:#8cc7ea;--blb:#17323f}
+#cloudguide{background:linear-gradient(180deg,var(--mi) 0,var(--bg) 100%)}
+#cloudguide .ch-top{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+#cloudguide h2{max-width:16em}
+#cloudguide .ch-sub{display:block;font:500 .52em/1.3 'Be Vietnam Pro',sans-serif;color:var(--mu);margin-top:.5em}
+#cloudguide .ch-lead{font-size:17px;max-width:34em}
+.ch-chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.ch-chips li{display:flex;align-items:center;gap:8px;background:var(--sf);border:1px solid var(--mi2);border-radius:99px;padding:7px 15px 7px 9px;font-weight:500;font-size:14.5px}
+.ch-ic{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blb);color:var(--bl);flex:none}
+.ch-ic svg{width:20px;height:20px}
+.ch-pics{display:grid;gap:12px}
+.ch-pics .fig{border-radius:18px}
+.ch-ind{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.ch-card{background:var(--sf);border:1px solid var(--mi2);border-radius:20px;padding:26px 26px 24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ch-hd{display:flex;align-items:center;gap:14px}
+.ch-card .ch-ic{width:48px;height:48px}.ch-card .ch-ic svg{width:27px;height:27px}
+.ch-card h3{margin:0}
+.ch-card .ch-k{font:600 12px 'Be Vietnam Pro';letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.ch-val{font:700 clamp(30px,4.4vw,44px)/1.1 Fraunces,Georgia,serif;color:var(--bl)}
+.ch-val small{font:500 15px 'Be Vietnam Pro',sans-serif;color:var(--mu);margin-left:6px}
+.ch-gauge{position:relative;height:12px;border-radius:99px;background:var(--mi2)}
+.ch-gauge i{position:absolute;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#6fb0d6,var(--bl))}
+.ch-gl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mu);margin-top:6px}
+.ch-vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ch-vs div{border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4}
+.ch-vs .ok{background:var(--blb);color:var(--tx)}.ch-vs .no{background:var(--cr);color:var(--tx)}
+.ch-vs b{display:block;font-size:13px;color:var(--bl)}.ch-vs .no b{color:var(--mu)}
+.ch-card ul{margin:0;padding-left:20px}.ch-card li{margin:6px 0}
+.ch-steps{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+.ch-steps li{position:relative;background:var(--sf);border:1px solid var(--mi2);border-radius:16px;padding:18px 16px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.ch-steps .n{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--g);color:var(--bg);font:700 14px 'Be Vietnam Pro',sans-serif}
+.ch-steps .tm{font:700 20px Fraunces,Georgia,serif;color:var(--bl);min-height:1.2em}
+.ch-steps p{margin:0;font-size:14.5px;line-height:1.5}
+.ch-steps .ch-ic{width:30px;height:30px}.ch-steps .ch-ic svg{width:18px;height:18px}
+.ch-h{margin:52px 0 0}
+.ch-tip{margin-top:34px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;background:var(--blb);border:1px solid var(--mi2);border-radius:20px;padding:24px 26px}
+.ch-tip .ch-ic{width:56px;height:56px;background:var(--sf)}.ch-tip .ch-ic svg{width:32px;height:32px}
+.ch-tip h3{margin:0 0 .25em}.ch-tip p{margin:0 0 .4em}.ch-tip p:last-child{margin:0}
+.ch-tip .btn{background:var(--g);color:var(--bg)}
+.ch-note{margin-top:26px;display:flex;gap:16px;align-items:flex-start;background:var(--ph);border:2px solid var(--au);border-radius:16px;padding:20px 22px}
+.ch-note svg{width:30px;height:30px;flex:none;color:#b97d00}
+.ch-note strong{display:block;margin-bottom:4px}.ch-note p{margin:0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ch-note svg{color:var(--au)}}
+:root[data-theme="dark"] .ch-note svg{color:var(--au)}
+@media(max-width:980px){.ch-steps{grid-template-columns:1fr 1fr}.ch-steps li:last-child{grid-column:1/-1}}
+@media(max-width:860px){#cloudguide .ch-top,.ch-ind{grid-template-columns:1fr}.ch-tip{grid-template-columns:auto 1fr}.ch-tip .btn{grid-column:1/-1;justify-self:start}}
+@media(max-width:520px){.ch-steps{grid-template-columns:1fr}.ch-vs{grid-template-columns:1fr}.ch-tip{grid-template-columns:1fr}.ch-card{padding:22px 18px}.ch-note{padding:16px}}
+</style></head><body>
+<header><div class="w nav"><a class="brand" href="#home"><img src="assets/images/logo.webp" alt="Cloudscape Travel logo"><span>Cloudscape Travel</span></a>
+<nav id="nv"></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="vi" aria-pressed="true">VI</button><button data-l="en" aria-pressed="false">EN</button></div>
+<button class="burger" id="bg" aria-label="Menu">☰</button></div></header>
+<main>
+<section id="home" class="hero">
+<svg class="hv" id="hsvg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c4a38"/><stop offset=".55" stop-color="#6d9a78"/><stop offset=".8" stop-color="#e9c477"/><stop offset="1" stop-color="#f4dfa4"/></linearGradient>
+<linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".92"/><stop offset="1" stop-color="#e9f0ea" stop-opacity=".55"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sk)"/><circle cx="1130" cy="560" r="120" fill="#f6b92e" opacity=".92"/>
+<path d="M0 640 L180 520 L330 600 L520 470 L700 590 L860 500 L1060 610 L1240 490 L1420 600 L1600 520 V900 H0Z" fill="#3b6b55" opacity=".75"/>
+<ellipse cx="380" cy="660" rx="420" ry="44" fill="url(#cl)"/><ellipse cx="1180" cy="650" rx="470" ry="40" fill="url(#cl)"/>
+<path d="M0 720 L140 640 L300 700 L470 600 L650 690 L820 620 L1000 700 L1180 610 L1360 690 L1600 630 V900 H0Z" fill="#245a40"/>
+<ellipse cx="760" cy="745" rx="560" ry="46" fill="url(#cl)"/><ellipse cx="1400" cy="760" rx="340" ry="36" fill="url(#cl)"/>
+<path d="M0 800 L200 730 L420 790 L640 720 L880 790 L1120 730 L1360 790 L1600 740 V900 H0Z" fill="#14432e"/>
+<ellipse cx="300" cy="835" rx="520" ry="38" fill="url(#cl)" opacity=".85"/><ellipse cx="1180" cy="845" rx="560" ry="36" fill="url(#cl)" opacity=".85"/>
+<path d="M0 860 L260 810 L560 860 L900 815 L1250 862 L1600 820 V900 H0Z" fill="#0d2a1a"/></svg>
+<div class="w"><p class="sl" data-i="slogan"></p><h1 data-i="headline"></h1><p data-i="heroD"></p>
+<div class="row"><a class="btn" href="#contact" data-i="cta1"></a><a class="btn o" href="#itinerary" data-i="cta2"></a></div>
+<div class="facts"><div><b data-i="f1"></b><span data-i="f1l"></span></div><div><b data-i="f2"></b><span data-i="f2l"></span></div><div><b data-i="f3"></b><span data-i="f3l"></span></div></div></div>
+</section>
+
+<section id="about"><div class="w split"><div><p class="eb">Cloudscape Travel</p><h2 data-i="aboutT"></h2><p data-i="aboutP"></p><p data-i="desc"></p><p data-i="aud"></p>
+</div><div class="logo-card"><img src="assets/images/logo.webp" alt="Cloudscape Travel – Beyond the Clouds" loading="lazy"></div></div><div class="w"><div class="ovg" id="usp" style="margin-top:36px"></div></div></section>
+
+<section id="overview"><div class="w"><h2 data-i="ovT"></h2><p class="lead" data-i="ovP"></p>
+<div class="ovg" id="ovg"></div>
+<div class="bk"><div><h3 data-i="bkT"></h3><p data-i="dates"></p></div><div class="bkc"><a href="tel:0961381434"><small data-i="tel"></small>0961 381 434</a><a href="mailto:cloudscape.booking@gmail.com"><small>Email</small>cloudscape.booking@gmail.com</a><span><small>Facebook</small>Cloudscape Travel</span><a class="btn" href="#contact" data-i="cta1"></a></div></div></div></section>
+
+<section id="itinerary"><div class="w"><h2 data-i="itT"></h2><p data-i="itP"></p><div class="tabs" role="tablist" id="tabs"></div><div id="day"></div></div></section>
+
+<section id="destinations"><div class="w"><h2 data-i="destT"></h2><p data-i="destP"></p><div class="dgr" id="dest"></div></div></section>
+
+<section id="stay"><div class="w"><h2 data-i="stayT"></h2><p data-i="stayP"></p>
+<div class="stay" style="margin-top:26px"><div><h3 data-i="camT"></h3><p data-i="camP"></p><ul class="ck" id="camL"></ul></div><div class="sg" id="camG"></div></div>
+<div class="dmap flat" id="camMap"><h3 data-i="locT"></h3><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.863893391937!2d104.42329867503841!3d21.278652780433774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31330700545d3c93%3A0xaf3819ee582211b4!2sCam's%20house%20homestay!5e1!3m2!1svi!2s!4v1797409935787!5m2!1svi!2s" title="Cam’s House Homestay" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<h3 style="margin-top:56px" data-i="dinT"></h3><p data-i="dinP"></p><div class="dgrid" id="din"></div></div></section>
+
+<section id="pricing"><div class="w"><h2 data-i="prT"></h2>
+<div class="pr"><div><h3 data-i="brk"></h3><table id="tb"></table>
+<h3 style="margin-top:28px" data-i="incT"></h3><ul class="ck" id="inc"></ul></div>
+<div><div class="tot"><p data-i="direct"></p><big id="d1"></big><p id="c1"></p><p id="c2"></p><hr style="border-color:rgba(255,255,255,.2)"><p data-i="grand"></p><big id="gt"></big><p data-i="refund"></p><big id="rt" style="font-size:30px"></big></div>
+<h3 style="margin-top:24px" data-i="offT"></h3><ul class="ck" id="off"></ul><p class="card b" style="font-size:14px" data-i="offN"></p><p style="margin-top:20px"><a class="btn" href="#contact" data-i="cta1"></a></p></div></div></div></section>
+
+<section id="weather"><div class="w"><h2 data-i="wxT"></h2><p class="lead" data-i="wxP"></p>
+<div class="wxbar"><div class="wxclock"><small data-i="wxNow"></small><b id="wxClock">–</b></div><div class="wxact"><span id="wxUpd"></span><button class="btn" id="wxRef" type="button" data-i="wxRef"></button></div></div>
+<div id="wxBody" aria-live="polite"></div>
+<p class="wxsrc"><span id="wxLoc"></span> · <span data-i="wxSrc"></span> <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a></p>
+</div></section>
+
+<section id="cloudguide"><div class="w" id="chRoot"></div></section>
+
+<section id="guide"><div class="w"><h2 data-i="gdT"></h2><div class="grid" id="gd"></div></div></section>
+
+<section id="gallery"><div class="w"><h2 data-i="galT"></h2><div class="tabs" id="gtabs"></div><div class="gal" id="gal"></div></div></section>
+
+<section id="contact"><div class="w split" style="align-items:start"><div><h2 data-i="ctT"></h2><p data-i="ctP"></p>
+<p><b data-i="tel"></b>: <a href="tel:0961381434">0961 381 434</a><br><b>Email</b>: <a href="mailto:cloudscape.booking@gmail.com">cloudscape.booking@gmail.com</a><br><b>Facebook</b>: Cloudscape Travel</p>
+<img src="assets/images/qr.png" alt="Facebook QR" style="width:140px;border-radius:8px;aspect-ratio:1;margin-bottom:16px"></div>
+<form id="f" novalidate><label><span data-i="fn"></span><input name="n" required autocomplete="name"></label>
+<div class="two"><label><span>Email</span><input name="e" type="email" required autocomplete="email"></label><label><span data-i="fp"></span><input name="p" type="tel" required autocomplete="tel"></label></div>
+<div class="two"><label><span data-i="fg"></span><input name="g" type="number" min="1" max="50" required></label><label><span data-i="fd"></span><input name="d" type="date" required></label></div>
+<label><span data-i="fm"></span><textarea name="m" rows="3"></textarea></label>
+<button class="btn" type="submit" data-i="fs"></button><p id="st" role="status" style="margin:0;font-size:14px"></p></form></div></section>
+</main>
+<footer>© Cloudscape Travel · <span data-i="slogan"></span></footer>
+<dialog id="lb"><img alt=""></dialog>
+<script>
+/* CONTENT: edit only the data objects below (owner-only; the public page has no editing UI).
+   IMAGES: IM holds the photos (key → data URI / URL). SL maps every photo slot on the page to an IM key.
+   To fill an empty slot, add the photo to IM and put its key as the 3rd item of that slot in SL.
+   NEEDS=false hides the "original photo needed" notes. */
+const NEEDS=false;
+const IM={"nh_v": "assets/images/nh_v.webp", "nh_f": "assets/images/nh_f.webp", "tm_v": "assets/images/tm_v.webp", "tm_n": "assets/images/tm_n.webp", "tm_f": "assets/images/tm_f.webp", "tm_d": "assets/images/tm_d.webp", "lvh_f": "assets/images/lvh_f.webp", "lvh_d": "assets/images/lvh_d.webp", "e00": "assets/images/e00.webp", "e05": "assets/images/e05.webp", "e06": "assets/images/e06.webp", "e07": "assets/images/e07.webp", "e08": "assets/images/e08.webp", "e10": "assets/images/e10.webp", "e11": "assets/images/e11.webp", "e12": "assets/images/e12.webp", "e13": "assets/images/e13.webp", "e14": "assets/images/e14.webp", "hero": "assets/images/hero.webp", "t_view": "assets/images/t_view.webp", "t_in": "assets/images/t_in.webp", "t_sign": "assets/images/t_sign.webp", "t_dusk": "assets/images/t_dusk.webp", "t_rise": "assets/images/t_rise.webp", "t_food": "assets/images/t_food.webp", "c_view": "assets/images/c_view.webp", "c_table": "assets/images/c_table.webp", "c_board": "assets/images/c_board.webp", "k_garden2": "assets/images/k_garden2.webp", "k_grill": "assets/images/k_grill.webp", "k_sign": "assets/images/k_sign.webp", "k_plate": "assets/images/k_plate.webp", "k_aerial": "assets/images/k_aerial.webp", "k_garden": "assets/images/k_garden.webp", "a_menu": "assets/images/a_menu.webp", "a_nuong": "assets/images/a_nuong.webp", "a_ga": "assets/images/a_ga.webp", "a_vit": "assets/images/a_vit.webp", "a_set": "assets/images/a_set.webp", "a_venue": "assets/images/a_venue.webp", "a_lau1": "assets/images/a_lau1.webp", "a_lau2": "assets/images/a_lau2.webp", "a_lau3": "assets/images/a_lau3.webp", "cam1": "assets/images/cam1.webp", "cam2": "assets/images/cam2.webp", "cam3": "assets/images/cam3.webp", "cam4": "assets/images/cam4.webp", "g_hot": "assets/images/g_hot.webp", "g_view": "assets/images/g_view.webp", "g_dusk": "assets/images/g_dusk.webp", "g_menu": "assets/images/g_menu.webp", "h_view": "assets/images/h_view.webp", "h_gate": "assets/images/h_gate.webp", "h_food": "assets/images/h_food.webp", "a_com1": "assets/images/a_com1.webp", "a_com2": "assets/images/a_com2.webp", "m_dusk": "assets/images/m_dusk.webp", "m_path": "assets/images/m_path.webp", "am_hut": "assets/images/am_hut.webp", "am_sunset": "assets/images/am_sunset.webp", "sl_sunrise": "assets/images/sl_sunrise.webp", "l_cafe": "assets/images/l_cafe.webp", "tn_meadow": "assets/images/tn_meadow.webp", "tn_clouds": "assets/images/tn_clouds.webp", "cd_tree": "assets/images/cd_tree.webp", "dg_ridge": "assets/images/dg_ridge.webp", "dg_balc": "assets/images/dg_balc.webp", "nd_path": "assets/images/nd_path.webp", "nd_hill": "assets/images/nd_hill.webp", "cv_hill": "assets/images/cv_hill.webp", "cv_stone": "assets/images/cv_stone.webp", "cv_herd": "assets/images/cv_herd.webp", "tt_center": "assets/images/tt_center.webp", "noibai": "assets/images/noibai.webp", "pho": "assets/images/pho.webp", "limo": "assets/images/limo.webp", "dr_in": "assets/images/dr_in.webp", "dr_menu": "assets/images/dr_menu.webp"};
+const POS={ov_d:'50% 50%',nh_v:'50% 60%',nh_f:'50% 62%',tm_v:'50% 55%',tm_n:'50% 70%',tm_f:'50% 96%',tm_d:'50% 82%',lvh_f:'50% 66%',lvh_d:'50% 78%',cv_hill:'50% 58%',cv_stone:'50% 90%',cv_herd:'50% 70%',nd_path:'50% 90%',nd_hill:'50% 80%',tn_meadow:'50% 60%',am_sunset:'50% 80%',am_hut:'50% 70%',m_path:'50% 28%',a_com1:'50% 66%',a_com2:'50% 68%',h_gate:'50% 52%',h_food:'50% 66%',cam3:'50% 38%',cam4:'50% 58%',cam1:'50% 55%',k_garden:'50% 72%',k_plate:'50% 55%',c_board:'50% 38%',c_table:'50% 50%',t_sign:'50% 26%',t_in:'50% 48%',t_food:'50% 60%',e00:'50% 74%',e02:'50% 62%',e07:'50% 50%',e08:'50% 42%',e10:'50% 42%',e11:'50% 72%',e13:'50% 62%'};
+const NAV=['home','about','overview','itinerary','destinations','stay','pricing','guide','gallery','contact'];
+const T={vi:{nav:['Trang chủ','Giới thiệu','Tổng quan','Lịch trình','Điểm đến','Lưu trú & ẩm thực','Giá & đặt tour','Cẩm nang','Thư viện ảnh','Liên hệ'],
+ovT:'Tổng quan tour',ovP:'Những thông tin chính của hành trình Tà Xùa 3 ngày 2 đêm.',ov:[['Thời lượng','3 ngày 2 đêm','Từ đêm khởi hành đến khi hạ cánh tại Huế'],['Di chuyển','Limousine giường nằm','Hà Nội ⇄ Tà Xùa, kèm vé bay khứ hồi Huế ⇄ Hà Nội'],['Lưu trú','Cam’s House – 2 đêm','Homestay, 2 khách/phòng']],bkT:'Đặt tour',locT:'Vị trí',wxT:'Thời tiết tại Tà Xùa',wxP:'Thời tiết chung của khu vực Tà Xùa (Bắc Yên, Sơn La), không phản ánh chính xác vi khí hậu của từng điểm tham quan.',wxNow:'Giờ Việt Nam',wxRef:'Làm mới',wxRefing:'Đang tải…',wxCur:'Thời tiết hiện tại',wxTemp:'Nhiệt độ',wxHum:'Độ ẩm',wxWind:'Tốc độ gió',wxFc:'Dự báo 7 ngày',wxRain:'Mưa',wxToday:'Hôm nay',wxUpd:'Cập nhật lúc',wxLoad:'Đang tải dữ liệu thời tiết…',wxErr:'Chưa thể tải dữ liệu thời tiết lúc này. Vui lòng kiểm tra kết nối mạng và bấm “Làm mới” để thử lại.',wxStale:'Chưa thể cập nhật lúc này nên đang hiển thị dữ liệu của lần cập nhật trước. Vui lòng bấm “Làm mới” để thử lại.',wxSrc:'Dữ liệu thời tiết từ',wxLoc:'Khu vực Tà Xùa (trung tâm Tà Xùa): 21,2768°B, 104,4320°Đ',wxc:{c0:'Trời quang',c1:'Chủ yếu quang đãng',c2:'Có mây rải rác',c3:'Nhiều mây',fog:'Sương mù',dz:'Mưa phùn',rain:'Mưa',frz:'Mưa đóng băng',snow:'Tuyết',sh:'Mưa rào',ssh:'Mưa tuyết rào',ts:'Dông',tsh:'Dông kèm mưa đá'},
+slogan:'Vượt ngàn mây trời, gần hơn với thiên nhiên',headline:'Tà Xùa – Ôm trọn vẻ đẹp vùng cao',
+heroD:'Khám phá vẻ đẹp ngoạn mục của Tà Xùa trong hành trình núi rừng 3 ngày 2 đêm.',
+desc:'Khám phá Tà Xùa (Sơn La) trong 3 ngày 2 đêm: săn mây, ngắm núi non hùng vĩ, thưởng thức ẩm thực địa phương và gặp gỡ văn hóa bản địa. Từ bình minh ở Sống Lưng Khủng Long đến hoàng hôn trên đồi Ameii.',
+cta1:'Đặt tour ngay',cta2:'Xem lịch trình',f1:'3 ngày 2 đêm',f1l:'Thời lượng',f2:'Huế ⇄ Tà Xùa',f2l:'Bay + limousine',f3:'Từ 8.600.000đ',f3l:'mỗi khách',
+aboutT:'Về chuyến đi',aboutP:'Hành trình xuyên đêm đưa bạn rời nhịp sống thường nhật để chạm tới “thiên đường mây” Tây Bắc, trọn gói từ Huế: vé bay, limousine, lưu trú và ăn uống.',aud:'Phù hợp với bạn trẻ ham khám phá, cặp đôi, người mê nhiếp ảnh và gia đình.',
+usp:[['Săn mây & điểm check-in nổi tiếng','Đuổi theo mây và lưu giữ khoảnh khắc đáng nhớ.'],['Ẩm thực Tây Bắc đích thực','Thưởng thức hương vị đặc trưng của vùng cao.'],['Trọn gói','Vé bay, limousine, lưu trú và ăn uống trong một gói.']],
+destT:'Điểm đến',destP:'Những tọa độ săn mây và check-in trong hành trình.',
+dest:[['Thảo nguyên Tà Xùa','Đồng cỏ xanh trải dài trên triền núi, không khí mát lành vùng cao.'],['Mỏm Cá Heo','Mỏm đá vươn mình giữa không trung, điểm check-in trứ danh.'],['Cây Cô Đơn','Đứng sừng sững bên dòng suối Sập, cho khung hình đầy chất thơ.'],['Ameii Hill','Toàn cảnh thung lũng và hoàng hôn nhuộm vàng sau dãy núi.'],['Sống Lưng Khủng Long Háng Đồng','Đón bình minh, biển mây đổ về thung lũng phẳng lặng như gương.'],['Đỉnh Gió','Núi non trùng điệp, ảnh góc rộng giữa đại dương mây trắng.'],['Núi Đôi Thiếu Nữ','Vẻ đẹp mềm mại, quyến rũ giữa núi đồi Tà Xùa.'],['Đồi Công Viên Mây','Không gian khoáng đạt để ghi lại những khung hình trải dài.'],['Trung tâm Tà Xùa','Chọn mật ong rừng và chè Shan Tuyết cổ thụ làm quà.']],
+itT:'Lịch trình tour',itP:'Theo thứ tự thời gian, từ đêm khởi hành đến khi hạ cánh tại Huế.',
+days:['Đêm khởi hành','Ngày 1','Ngày 2','Ngày 3'],dt:['Huế – Hà Nội – Tà Xùa','Săn mây – Thảo nguyên – Cây Cô Đơn – Ameii Hill','Sống lưng khủng long Háng Đồng – Đỉnh Gió','Chợ vùng cao – Hà Nội – Huế'],
+stayT:'Lưu trú & ẩm thực',stayP:'Nơi nghỉ và những điểm dừng ăn uống trong hành trình.',
+camT:'Cam’s House Homestay',camP:'Lưu trú 2 đêm, 2 khách/phòng. Ngày 1 nhận phòng và gửi hành lý; ngày 3 săn mây ngay tại ban công phòng rồi trả phòng.',
+camL:['Ngày 1 · 06:00–07:00: nhận phòng, gửi hành lý','Ngày 3 · 05:30–06:00: săn mây từ ban công phòng','Ngày 3 · 09:00–10:00: thu dọn hành lý, trả phòng'],
+dinT:'Nhà hàng & quán cà phê',dinP:'Ảnh món chỉ mang tính minh họa, trừ khi ghi “Ảnh quán”.',menuT:'Thực đơn',
+tg:{f:'Ảnh minh họa',v:'Ảnh quán',x:'Ảnh tham khảo'},
+prT:'Giá tour & thông tin đặt tour',brk:'Chi phí chi tiết (mỗi khách)',direct:'Tổng chi phí trực tiếp / khách',c1:'Quỹ dự phòng',c2:'Phí điều hành tour',grand:'Tổng giá / khách',refund:'Nếu hoàn lại quỹ dự phòng (không phát sinh):',cn:'Quỹ dự phòng chỉ dùng cho chi phí phát sinh, hoàn lại nếu không có sự cố.',
+incT:'Giá đã gồm',inc:['Vé bay khứ hồi Huế ↔ Hà Nội','Limousine khứ hồi Hà Nội ↔ Tà Xùa','Cam’s House Homestay 2 đêm (2 khách/phòng)','Các bữa ăn theo lịch trình','Cà phê, đồ uống và chi phí tham quan khác'],
+offT:'Ưu đãi',off:['Miễn phí thuê xe máy trong 3 ngày ở Tà Xùa','Đặt sớm: giảm 150.000đ/khách','Nhóm từ 5 khách: giảm 100.000đ/khách','Tặng bữa sáng ngày 3 tại homestay'],offN:'Chỉ áp dụng một trong hai ưu đãi giảm giá (đặt sớm hoặc nhóm). Bữa sáng ngày 3 áp dụng cho cả hai.',
+galT:'Thư viện ảnh',gall:'Tất cả',gcat:['Cảnh quan Tà Xùa','Điểm đến','Ẩm thực địa phương','Lưu trú & trải nghiệm'],gdT:'Cẩm nang du lịch',
+gd:[['Thời tiết & thời điểm đẹp nhất','Mùa săn mây thường kéo dài từ tháng 10 đến tháng 4 năm sau, đẹp nhất khoảng tháng 11–3. Sáng sớm và chiều muộn là thời điểm lý tưởng để ngắm biển mây. Thời tiết vùng cao khá lạnh, đặc biệt vào ban đêm và sáng sớm.'],['Ẩm thực địa phương','Thưởng thức mẹt gà đồi nướng mắc khén, xôi nếp nương, lẩu gà đen H’Mông và các món nướng than hồng. Đừng quên thưởng thức phở Hà Nội trong đêm khởi hành.'],['Đặc sản mang về','Mật ong rừng nguyên bản và chè Shan Tuyết cổ thụ Tà Xùa là những món quà đậm hương vị núi rừng Tây Bắc.'],['Lưu ý quan trọng','Nên đặt trước Thào Cô Đơn (ít nhất 1 ngày), A Phủ và Gió Bản. Nhạc acoustic tại Nhà H’Mong Cà Phê diễn ra vào cuối tuần. Ngày 2 khởi hành lúc 04:30 để đón bình minh.'],['Kinh nghiệm & mẹo','Mang áo ấm, giày có độ bám tốt và áo mưa nhẹ. Chuẩn bị sạc dự phòng, kiểm tra dự báo thời tiết trước chuyến đi và giữ lịch trình linh hoạt vì biển mây không xuất hiện mỗi ngày.']],
+ctT:'Liên hệ & đặt tour',ctP:'Gửi yêu cầu, chúng tôi sẽ liên hệ lại với bạn.',tel:'Điện thoại',dates:'Liên hệ Cloudscape Travel để được tư vấn lịch khởi hành và thông tin đặt tour.',
+fn:'Họ và tên',fp:'Số điện thoại',fg:'Số lượng khách',fd:'Ngày khởi hành mong muốn',fm:'Ghi chú (không bắt buộc)',fs:'Gửi yêu cầu đặt tour',err:'Vui lòng điền đầy đủ thông tin hợp lệ.',ok:'Đang mở ứng dụng email để gửi yêu cầu tới Cloudscape Travel.',sub:'Đặt tour Tà Xùa 3N2Đ'},
+en:{nav:['Home','About','Overview','Itinerary','Destinations','Stay & dining','Price & booking','Travel guide','Gallery','Contact'],
+ovT:'Tour overview',ovP:'The key details of your 3-day, 2-night Ta Xua journey.',ov:[['Duration','3 Days 2 Nights','From the departure night to landing back in Hue'],['Transportation','Sleeper limousine','Hanoi ⇄ Ta Xua, with round-trip flights Hue ⇄ Hanoi'],['Accommodation','Cam’s House – 2 nights','Homestay, 2 guests per room']],bkT:'Book your tour',locT:'Location',wxT:'Ta Xua Weather',wxP:'General weather for the Ta Xua area (Bac Yen, Son La), not the exact microclimate of each individual attraction.',wxNow:'Vietnam time',wxRef:'Refresh',wxRefing:'Loading…',wxCur:'Current Weather',wxTemp:'Temperature',wxHum:'Humidity',wxWind:'Wind Speed',wxFc:'7-Day Forecast',wxRain:'Rain',wxToday:'Today',wxUpd:'Updated at',wxLoad:'Loading weather data…',wxErr:'We couldn’t load the weather data right now. Please check your connection and press “Refresh” to try again.',wxStale:'We couldn’t refresh just now, so you’re seeing the previous update. Please press “Refresh” to try again.',wxSrc:'Weather data by',wxLoc:'Ta Xua area (Ta Xua town centre): 21.2768°N, 104.4320°E',wxc:{c0:'Clear sky',c1:'Mainly clear',c2:'Partly cloudy',c3:'Overcast',fog:'Fog',dz:'Drizzle',rain:'Rain',frz:'Freezing rain',snow:'Snow',sh:'Rain showers',ssh:'Snow showers',ts:'Thunderstorm',tsh:'Thunderstorm with hail'},
+slogan:'Beyond the Clouds Closer to Nature',headline:'Ta Xua – Embrace the Beauty of the Highlands',
+heroD:'Discover the breathtaking beauty of Ta Xua on a 3-day, 2-night mountain escape.',
+desc:'Discover Ta Xua, Son La, on a 3-day, 2-night mountain escape: spectacular cloud hunting, majestic views, local cuisine and authentic cultural encounters. From sunrise at the Dinosaur Spine to sunset at Ameii Hill.',
+cta1:'Book now',cta2:'View itinerary',f1:'3 days 2 nights',f1l:'Duration',f2:'Hue ⇄ Ta Xua',f2l:'Flights + limousine',f3:'From 8,600,000 VND',f3l:'per person',
+aboutT:'About the trip',aboutP:'An overnight journey takes you away from everyday life to the enchanting cloud paradise of Vietnam’s Northwest, all-in from Hue: flights, limousine, accommodation and meals.',aud:'Perfect for young explorers, couples, photography enthusiasts and families.',
+usp:[['Cloud hunting & iconic check-in spots','Chase the clouds and capture breathtaking moments.'],['Authentic Northwest cuisine','Savor the distinctive flavors of the Northwest.'],['All-in-one package','Flights, limousine, accommodation and meals in one package.']],
+destT:'Destinations',destP:'The cloud-hunting and photo spots on your journey.',
+dest:[['Ta Xua Grassland','Endless green meadows along the slopes and crisp highland air.'],['Dolphin Cliff','A rock that rises dramatically above the landscape; an iconic photo spot.'],['Lonely Tree','Stands proudly beside Sap Stream for poetic, picture-perfect shots.'],['Ameii Hill','Sweeping valley views and a golden sunset behind the ranges.'],['Hang Dong Dinosaur Spine','Sunrise and a sea of clouds rolling into a mirror-still valley.'],['Wind Peak','Endless mountain ranges and wide shots over a sea of white clouds.'],['Maiden Twin Mountains','The graceful, soft beauty of Ta Xua’s peaks.'],['Cloud Park Hill','Open, expansive landscapes for sweeping photographs.'],['Ta Xua town center','Pick up wild forest honey and ancient Shan Tuyet tea.']],
+itT:'Tour itinerary',itP:'In chronological order, from the departure night to landing in Hue.',
+days:['Departure night','Day 1','Day 2','Day 3'],dt:['Hue – Hanoi – Ta Xua','Cloud hunting – Grassland – Lonely Tree – Ameii Hill','Hang Dong Dinosaur Spine – Wind Peak','Highland market – Hanoi – Hue'],
+stayT:'Stay & dining',stayP:'Where you’ll sleep and the places you’ll eat and drink along the way.',
+camT:'Cam’s House Homestay',camP:'Two nights, 2 guests per room. Check in and leave your luggage on Day 1; on Day 3 watch the clouds drift up to your bedroom balcony before check-out.',
+camL:['Day 1 · 06:00–07:00: check-in and luggage drop','Day 3 · 05:30–06:00: cloud hunting from your balcony','Day 3 · 09:00–10:00: pack up and check out'],
+dinT:'Restaurants & coffee shops',dinP:'Food photos are illustrative unless labelled “Venue photo”.',menuT:'Menu',
+tg:{f:'Illustrative',v:'Venue photo',x:'Reference photo'},
+prT:'Tour price & booking information',brk:'Detailed cost breakdown (per person)',direct:'Total direct costs / person',c1:'Contingency fund',c2:'Tour operating fee',grand:'Grand total / person',refund:'If the contingency fund is refunded (no incidents):',cn:'The contingency fund covers unexpected expenses and is refunded if none arise.',
+incT:'What’s included',inc:['Round-trip flights Hue ↔ Hanoi','Round-trip limousine Hanoi ↔ Ta Xua','Cam’s House Homestay, 2 nights (2 guests per room)','Meals as per the itinerary','Coffee, beverages and other sightseeing expenses'],
+offT:'Exclusive discounts',off:['Free motorbike rental for your 3 days in Ta Xua','Early bird: save 150,000 VND per person','Groups of 5+: save 100,000 VND per person','Free Day 3 breakfast at the homestay'],offN:'Only one of the two discounts (early bird or group) applies per booking. The free Day 3 breakfast applies to both.',
+galT:'Gallery',gall:'All',gcat:['Ta Xua landscapes','Attractions','Local cuisine','Stay & local experiences'],gdT:'Travel guide',
+gd:[['Weather & best time to visit','The cloud-hunting season generally runs from October to April, with November to March being the most favorable period. Early mornings and late afternoons offer ideal opportunities to admire the sea of clouds. Mountain temperatures can be quite cold, especially at night and in the early morning.'],['Local cuisine','Enjoy grilled hill chicken seasoned with mac khen, Northwest sticky rice, H’Mong black chicken hotpot, and charcoal-grilled specialties. Do not miss a bowl of Hanoi pho on the departure night.'],['Local souvenirs','Take home authentic wild forest honey and ancient Shan Tuyet tea from Ta Xua, two specialties that capture the flavors of Vietnam’s Northwest highlands.'],['Important notes','Book Thao Co Don at least one day in advance, as well as A Phu and Gio Ban. Acoustic music at Nha H’Mong Ca Phe is available on weekends. Day 2 starts at 4:30 AM for sunrise viewing.'],['Travel tips','Bring warm clothing, comfortable shoes with good grip, and a light raincoat. Pack a power bank, check the weather forecast before departure, and keep your plans flexible, as cloud formations cannot be guaranteed every day.']],
+ctT:'Contact & booking',ctP:'Send a request and we’ll get back to you.',tel:'Phone',dates:'Contact Cloudscape Travel for departure schedules and booking information.',
+fn:'Full name',fp:'Phone number',fg:'Number of guests',fd:'Preferred departure date',fm:'Notes (optional)',fs:'Send booking request',err:'Please fill in all fields with valid information.',ok:'Opening your email app to send the request to Cloudscape Travel.',sub:'Ta Xua 3D2N tour booking'}};
+
+/* PHOTO SLOTS: key:[VI caption, EN caption, IM key or null, kind]  kind: p=place, v=venue photo, f=food (illustrative), x=reference */
+const SL={
+hanoi:['Hà Nội – sân bay Nội Bài','Hanoi – Noi Bai Airport','noibai','p'],limo:['Limousine giường nằm cao cấp','Premium sleeper limousine','limo','p'],
+dr_v:['Không gian Dragon Restaurant','Inside Dragon Restaurant','dr_in','v'],dr_m:['Thực đơn phở Dragon Restaurant','Dragon Restaurant pho menu','dr_menu','x'],dr_f:['Phở bò Hà Nội','Hanoi beef pho','pho','f'],
+cam_ext:['Cam’s House – sân vườn hoa nhìn ra núi','Cam’s House – flower garden facing the mountains','cam1','v'],cam_room:['Cam’s House – phòng nghỉ nhìn ra biển mây','Cam’s House – guest room overlooking the clouds','cam4','v'],cam_balc:['Cam’s House – sân vườn ngắm biển mây lúc hoàng hôn','Cam’s House – garden over the sea of clouds at dusk','cam2','v'],cam_cloud:['Bình minh và mây tràn qua cửa sổ phòng Cam’s House','Sunrise and drifting clouds from a Cam’s House window','cam3','v'],
+th_sign:['Cổng Thào Coffee về đêm','Thao Coffee entrance at night','t_sign','v'],th_view:['Sân gỗ ngắm biển mây – Thào Coffee','Cloud-sea terrace – Thao Coffee','t_view','v'],th_in:['Không gian bên trong Thào Coffee','Inside Thao Coffee','t_in','v'],th_food:['Đồ ăn & thức uống tại Thào Coffee','Food and drinks at Thao Coffee','t_food','x'],
+tcd_view:['Ban công gỗ ngắm hồ xanh – Thào Cô Đơn','Wooden balcony over the green lake – Thao Co Don','c_view','v'],tcd_table:['Bàn ăn nhìn ra hồ – Thào Cô Đơn','Table overlooking the lake – Thao Co Don','c_table','v'],tcd_board:['Bảng thực đơn “Cơm Nhà Thào” tại quán','“Com Nha Thao” menu board at the restaurant','c_board','x'],tcd_c:['Mẹt gà đồi nướng mắc khén','Grilled hill chicken with mắc khén','e06','f'],tcd_r:['Xôi nếp Tây Bắc','Northwest highland sticky rice','e13','f'],
+cc_aerial:['Tiệm nướng Cánh Cam nhìn từ trên cao về đêm','Canh Cam grill house from above at night','k_aerial','v'],cc_sign:['Biển đèn “Tiệm Nướng Cánh Cam”','“Tiem Nuong Canh Cam” neon sign','k_sign','v'],cc_plate:['Khay đồ nướng tại Tiệm nướng Cánh Cam','Grilled platter at Canh Cam','k_plate','v'],cc_garden:['Vườn hoa trước quán lúc chiều tà','Flower garden at dusk','k_garden','v'],
+lvh_v:['Cafe Làng Văn Hóa – góc check-in Tà Xùa','Lang Van Hoa Cafe – Ta Xua check-in corner','l_cafe','v'],lvh_f:['Bữa sáng nhẹ & đồ uống','Light breakfast & drinks','lvh_f','f'],lvh_d:['Đồ uống tại quán','Drinks at the cafe','lvh_d','f'],
+ap_v:['Không gian Nhà hàng A Phủ Tà Xùa','Inside A Phu Ta Xua Restaurant','a_venue','v'],ap_f:['Mâm cơm bản địa tại Nhà hàng A Phủ','Highland set meal at A Phu Restaurant','a_com2','f'],ap_com1:['Mâm cơm A Phủ – nộm củ hũ dừa rừng, rau xào, thịt xào','A Phu meal – wild coconut-heart salad, stir-fried greens and pork','a_com1','f'],ap_lau2:['Lẩu A Phủ Tà Xùa','A Phu Ta Xua hotpot','a_lau2','f'],
+ap_l1:['Lẩu A Phủ Tà Xùa – nước lẩu cà chua nấm','A Phu hotpot with tomato and mushroom broth','a_lau1','f'],ap_l3:['Bàn lẩu gà đen A Phủ','A Phu black chicken hotpot table','a_lau3','f'],
+ap_ga:['Lẩu gà đen A Phủ (ảnh giới thiệu quán)','A Phu black chicken hotpot (restaurant promo)','a_ga','x'],ap_vit:['Vịt quay lò đất sét A Phủ (ảnh giới thiệu quán)','A Phu clay-oven roast duck (restaurant promo)','a_vit','x'],
+ap_set:['Set nướng A Phủ – combo 9 món (ảnh giới thiệu quán)','A Phu grill set, 9-dish combo (restaurant promo)','a_set','x'],ap_ng:['Khay đồ nướng & bếp than A Phủ','A Phu grilled platter and charcoal grill','a_nuong','f'],
+ap_menu:['Thực đơn A Phủ (ảnh giới thiệu quán)','A Phu menu highlights (restaurant promo)','a_menu','x'],
+gb_v:['Sân gỗ ngắm biển mây – Nhà hàng Gió Bản','Cloud-sea terrace – Gio Ban Restaurant','g_view','v'],gb_f:['Lẩu gà đen H’Mông','H’Mong black chicken hotpot','g_hot','f'],
+gb_v2:['Nhà hàng Gió Bản lúc hoàng hôn','Gio Ban Restaurant at dusk','g_dusk','v'],gb_m:['Thực đơn Nhà hàng Gió Bản','Gio Ban Restaurant menu','g_menu','x'],
+tm_v:['Cổng Tiệm cà phê Trạm Mây','Tram May Cafe entrance','tm_v','v'],tm_n:['Trạm Mây về đêm dưới trăng','Tram May at night under the moon','tm_n','v'],tm_f:['Bữa sáng nhẹ ngắm biển mây','Light breakfast with a mountain view','tm_f','f'],tm_d:['Đồ uống và thực đơn Trạm Mây','Drinks and menu at Tram May','tm_d','x'],
+hb_v:['Sân nhà hàng Hoa Ban nhìn ra núi','Hoa Ban Restaurant terrace facing the mountains','h_view','v'],hb_f:['Bàn đồ nướng tại Nhà hàng Hoa Ban','Grill table at Hoa Ban Restaurant','h_food','f'],hb_v2:['Cổng Nhà hàng – Homestay Hoa Ban','Hoa Ban Restaurant & Homestay gate','h_gate','v'],
+nh_v:['Góc check-in Nhà H’Mong Cà Phê','Nha H’Mong Cafe check-in corner','nh_v','v'],nh_f:['Đồ uống và bánh ngọt tại Nhà H’Mong','Drinks and desserts at Nha H’Mong','nh_f','f']};
+SL.ov_d=['Săn mây trên Sống Lưng Khủng Long Háng Đồng','Cloud hunting on the Háng Đồng Dinosaur Spine','sl_sunrise','p'];SL.ov_t=['Limousine giường nằm cao cấp','Premium sleeper limousine','limo','p'];SL.ov_s=['Cam’s House – sân vườn hoa nhìn ra núi','Cam’s House – flower garden facing the mountains','cam1','p'];
+T.vi.dest.forEach((d,i)=>SL['dest'+i]=[d[0],T.en.dest[i][0],null,'p']);
+SL.dest0[2]='tn_meadow';SL.dest0b=['Biển mây và ruộng bậc thang nhìn từ thảo nguyên Tà Xùa','Sea of clouds and terraced fields from the Ta Xua grassland','tn_clouds','p'];SL.dest1[2]='m_dusk';SL.dest8[2]='tt_center';SL.dest7[2]='cv_hill';SL.dest7b=['Đồi cỏ xanh phủ mây – Đồi Công Viên Mây','Green hill above the clouds – Cloud Park Hill','cv_stone','p'];SL.dest7c=['Đàn ngựa và người dân bản địa trên đồi cỏ','Horses and local villagers on the grassy hill','cv_herd','p'];SL.dest6[2]='nd_path';SL.dest6b=['Đường đá lên đồi cỏ xanh – Núi Đôi Thiếu Nữ','Stone path over the green hills – Maiden Twin Mountains','nd_hill','p'];SL.dest5[2]='dg_ridge';SL.dest5b=['Biển mây nhìn từ ban công gỗ','Sea of clouds seen from a wooden balcony','dg_balc','p'];SL.dest2[2]='cd_tree';SL.dest3[2]='am_sunset';SL.dest4[2]='sl_sunrise';SL.dest3b=['Ameii Hill – chòi gỗ trên đồi cỏ nhìn ra biển mây','Ameii Hill – wooden hut on the grassy hill over the sea of clouds','am_hut','p'];SL.dest1b=['Mỏm Cá Heo – lối đá lên đỉnh và cây trên mỏm','Dolphin Cliff – stone path and lone tree on the rock','m_path','p'];
+
+const DAYS=[[
+'18:00–20:00|Bay Phú Bài (Huế) → Nội Bài (Hà Nội)|Fly Phu Bai (Hue) → Noi Bai (Hanoi)||hanoi',
+'20:00–21:00|Bữa tối phở Hà Nội xưa|Traditional Hanoi pho dinner|Dragon Restaurant|dr_v,dr_f',
+'21:30–06:00|Limousine giường nằm cao cấp xuyên đêm về Tà Xùa|Premium overnight sleeper limousine to Ta Xua||limo'],[
+'06:00–07:00|Xe trung chuyển bản địa, nhận phòng, gửi hành lý|Local shuttle, check-in, luggage drop|Cam’s House|cam_ext',
+'07:30–08:30|Bữa sáng & cà phê giữa biển mây|Breakfast & coffee above the clouds|Thào Coffee|th_view,th_food',
+'08:30–10:00|Dạo thảo nguyên Tà Xùa|Explore Ta Xua grassland||dest0,dest0b',
+'10:00–11:30|Check-in Mỏm Cá Heo & Cây Cô Đơn bên suối Sập|Photo stops at Dolphin Cliff & Lonely Tree by Sap Stream||dest1,dest1b,dest2',
+'11:30–13:30|Mẹt gà đồi nướng mắc khén, xôi nếp nương (đặt trước 1 ngày)|Grilled hill chicken with mắc khén, sticky rice (reserve 1 day ahead)|Thào Cô Đơn|tcd_view,tcd_c,tcd_r',
+'14:00–17:30|Ngắm toàn cảnh thung lũng và hoàng hôn|Valley views and sunset|Ameii Hill|dest3,dest3b',
+'19:30–21:30|Tiệc nướng quanh bếp than, rồi về homestay|Charcoal BBQ, then back to the homestay|Nhà hàng Cánh Cam|cc_plate,cc_aerial'],[
+'04:30–07:30|Đón bình minh, săn biển mây|Sunrise and sea of clouds|Sống Lưng Khủng Long Háng Đồng|dest4',
+'07:30–08:30|Điểm tâm & thưởng trà ngắm mây|Breakfast & cloudside drinks|Cafe Làng Văn Hóa|lvh_v',
+'08:30–11:00|Chinh phục Đỉnh Gió, chụp ảnh góc rộng|Conquer Wind Peak, panoramic photos||dest5,dest5b',
+'11:30–13:30|Cơm bản địa (đặt bàn trước), nghỉ tại homestay|Highland lunch (reserve ahead), rest at homestay|Nhà hàng A Phủ Tà Xùa|ap_v,ap_f',
+'14:30–17:30|Núi Đôi Thiếu Nữ & Đồi Công Viên Mây|Maiden Twin Mountains & Cloud Park Hill||dest6,dest6b,dest7,dest7b,dest7c',
+'18:30–20:00|Lẩu gà đen H’Mông (đặt bàn trước)|H’Mong black chicken hotpot (reserve ahead)|Nhà hàng Gió Bản|gb_f',
+'20:00–21:30|Cà phê và nhạc acoustic (dịp cuối tuần)|Coffee & acoustic music (weekends)|Nhà H’Mong Cà Phê|nh_v,nh_f'],[
+'05:30–06:00|Săn mây ngay tại ban công phòng|Cloud hunting from your balcony|Cam’s House|cam_cloud',
+'06:00–07:00|Bữa sáng nhẹ|Light breakfast|Trạm Mây|tm_f',
+'07:00–08:30|Mua mật ong rừng, chè Tà Xùa cổ thụ Shan Tuyết|Shop for wild honey and ancient Shan Tuyet tea|Trung tâm Tà Xùa|dest8',
+'09:00–10:00|Thu dọn hành lý, trả phòng|Pack and check out|Cam’s House|',
+'10:30–19:00|Limousine về Hà Nội, ăn trưa dọc đường|Limousine to Hanoi, lunch on the way|Nhà hàng Hoa Ban Bắc Yên (Sơn La)|hb_v,hb_f',
+'19:00–21:30|Ra sân bay Nội Bài, bay về Phú Bài (Huế)|Noi Bai airport, flight to Phu Bai (Hue)||',
+'21:30|Hạ cánh Huế, kết thúc hành trình|Land in Hue – the journey ends||']];
+
+/* DINING: id, VI name, EN name, VI when, EN when, photo slots, VI menu, EN menu, VI note, EN note, css class */
+const DIN=[
+['dr','Dragon Restaurant','Dragon Restaurant','Đêm khởi hành · 20:00–21:00','Departure night · 20:00–21:00',['dr_v','dr_f','dr_m'],
+['Phở tái','Phở chín','Phở tái chín','Phở tái nạm','Phở nạm','Phở tái gầu','Phở gầu','Phở bắp','Phở bắp gầu','Phở đặc biệt','Quẩy giòn','Trứng chần'],
+['Rare beef pho','Well-done beef pho','Rare and well-done beef pho','Rare beef and flank pho','Flank beef pho','Rare beef and brisket pho','Brisket pho','Beef shank pho','Beef shank and brisket pho','Special pho','Crispy fried dough sticks','Soft-boiled egg'],'Ảnh thực đơn chỉ để tham khảo; thực đơn và giá của tour theo lịch trình và bảng giá.','The menu photo is for reference only; the tour menu and price follow the itinerary and pricing table.','dr'],
+['th','Thào Coffee','Thao Coffee','Ngày 1 · sáng','Day 1 · morning',['th_sign','th_view','th_in','th_food'],['Bữa sáng (mì tôm / bánh mì)','Cà phê và các loại đồ uống'],['Breakfast options (instant noodles / bread)','Coffee and a variety of beverages'],'','','q'],
+['tcd','Thào Cô Đơn','Thao Co Don','Ngày 1 · trưa (đặt trước 1 ngày)','Day 1 · lunch (reserve 1 day ahead)',['tcd_c','tcd_r','tcd_board','tcd_view','tcd_table'],['Mẹt gà đồi nướng mắc khén','Xôi nếp Tây Bắc'],['Grilled hill chicken platter with mắc khén spices','Sticky rice from the Northwest highlands'],'Ảnh bảng thực đơn chỉ để tham khảo; thực đơn và giá của tour theo lịch trình và bảng giá.','The menu-board photo is for reference only; the tour menu and price follow the itinerary and pricing table.','wd'],
+['cc','Nhà hàng Cánh Cam','Canh Cam Restaurant','Ngày 1 · tối','Day 1 · dinner',['cc_aerial','cc_sign','cc_plate','cc_garden'],['Các món nướng tổng hợp'],['Assorted grilled dishes'],'','','q'],
+['lvh','Cafe Làng Văn Hóa','Lang Van Hoa Cafe','Ngày 2 · sáng','Day 2 · morning',['lvh_v','lvh_f','lvh_d'],['Cà phê và các loại đồ uống','Bữa sáng'],['Coffee and a variety of beverages','Breakfast'],'','',''],
+['ap','Nhà hàng A Phủ Tà Xùa','A Phu Ta Xua Restaurant','Ngày 2 · trưa (đặt bàn trước)','Day 2 · lunch (reserve ahead)',['ap_v','ap_f','ap_com1','ap_lau2','ap_l1','ap_l3','ap_ga','ap_vit','ap_set','ap_ng','ap_menu'],['Cơm truyền thống với đặc sản Tây Bắc'],['Traditional rice dishes featuring Northwest specialties'],'Ảnh chỉ mang tính minh họa.','Photos are illustrative only.','ap'],
+['gb','Nhà hàng Gió Bản','Gio Ban Restaurant','Ngày 2 · tối (đặt bàn trước)','Day 2 · dinner (reserve ahead)',['gb_f','gb_v','gb_v2','gb_m'],['Lẩu gà đen H’Mông'],['H’Mong black chicken hotpot'],'Ảnh thực đơn chỉ để tham khảo; thực đơn và giá của tour theo lịch trình và bảng giá.','The menu photo is for reference only; the tour menu and price follow the itinerary and pricing table.','gb'],
+['tm','Trạm Mây','Tram May','Ngày 3 · sáng','Day 3 · morning',['tm_v','tm_n','tm_f','tm_d'],['Bữa sáng nhẹ'],['Light breakfast'],'','','q'],
+['hb','Nhà hàng Hoa Ban Bắc Yên (Sơn La)','Hoa Ban Bac Yen Restaurant (Son La)','Ngày 3 · trưa','Day 3 · lunch',['hb_v','hb_v2','hb_f'],['Thực đơn set cho đoàn'],['Set lunch menu for tour groups'],'','','hb']];
+
+/* GALLERY: [IM key, VI caption, EN caption, category 0 landscape · 1 attraction · 2 cuisine · 3 stay/experience] */
+const GALI=[
+['k_aerial','Tiệm nướng Cánh Cam nhìn từ trên cao về đêm','Canh Cam grill house from above at night',3],['k_plate','Khay đồ nướng tại Tiệm nướng Cánh Cam','Grilled platter at Canh Cam',2],['k_grill','Bếp nướng than và khay đồ nướng','Charcoal grill and grilled platter',2],['k_sign','Biển đèn “Tiệm Nướng Cánh Cam”','“Tiem Nuong Canh Cam” neon sign',3],['k_garden','Vườn hoa trước quán lúc chiều tà','Flower garden at dusk',3],['k_garden2','Vườn hoa về đêm','Flower garden at night',3],
+['t_rise','Bình minh biển mây từ sân gỗ Thào Coffee','Sunrise over the sea of clouds from the Thao Coffee terrace',0],['t_dusk','Biển mây lúc hoàng hôn – Thào Coffee','Sea of clouds at dusk – Thao Coffee',0],['t_view','Sân gỗ ngắm biển mây – Thào Coffee','Cloud-sea terrace – Thao Coffee',0],
+['t_sign','Cổng Thào Coffee về đêm','Thao Coffee entrance at night',3],['t_in','Không gian bên trong Thào Coffee','Inside Thao Coffee',3],['t_food','Đồ ăn & thức uống tại Thào Coffee','Food and drinks at Thao Coffee',2],
+['e06','Gà đồi nướng mắc khén','Grilled hill chicken with mắc khén',2],['e13','Xôi nếp tím','Purple sticky rice',2],['e10','Đồ nướng tổng hợp: thịt, rau củ, nấm','Assorted grilled meats, vegetables and mushrooms',2],
+['e05','Mâm ẩm thực Tây Bắc','Northwest food platter',2],['e07','Mâm gà nướng và món ăn kèm','Roast chicken platter with side dishes',2],['e08','Mâm nhiều món vùng cao','Highland feast spread',2],['e12','Lẩu vùng cao','Highland hotpot',2],['e14','Xôi ngũ sắc','Five-colour sticky rice',2],
+['e00','Bữa sáng & cà phê ngắm núi lúc hoàng hôn','Breakfast and coffee with a sunset mountain view',3],['c_view','Ban công gỗ ngắm hồ xanh – Thào Cô Đơn','Wooden balcony over the green lake – Thao Co Don',0],['c_table','Bàn ăn nhìn ra hồ – Thào Cô Đơn','Table overlooking the lake – Thao Co Don',3],['c_board','Bảng thực đơn “Cơm Nhà Thào” tại quán','“Com Nha Thao” menu board at the restaurant',3],['e11','Bữa tối nướng ngoài trời ban đêm','Evening outdoor grilled dinner',3],
+['a_com2','Mâm cơm bản địa tại Nhà hàng A Phủ','Highland set meal at A Phu Restaurant',2],['a_com1','Mâm cơm A Phủ – nộm củ hũ dừa rừng, rau xào, thịt xào','A Phu meal – wild coconut-heart salad, stir-fried greens and pork',2],
+['a_venue','Không gian Nhà hàng A Phủ Tà Xùa','Inside A Phu Ta Xua Restaurant',3],['a_lau1','Lẩu A Phủ – nước lẩu cà chua nấm','A Phu hotpot with tomato and mushroom broth',2],['a_lau2','Lẩu A Phủ – nước lẩu trong, vịt quay, khoai chiên','A Phu clear-broth hotpot, roast duck, fries',2],['a_lau3','Bàn lẩu gà đen A Phủ','A Phu black chicken hotpot table',2],
+['a_ga','Lẩu gà đen A Phủ','A Phu black chicken hotpot',2],['a_vit','Vịt quay lò đất sét A Phủ','A Phu clay-oven roast duck',2],['a_set','Set nướng A Phủ – combo 9 món','A Phu grill set, 9-dish combo',2],['a_nuong','Khay đồ nướng & bếp than A Phủ','A Phu grilled platter and charcoal grill',2],['a_menu','Thực đơn nổi bật của A Phủ','A Phu menu highlights',3],
+['g_hot','Lẩu gà đen H’Mông – Nhà hàng Gió Bản','H’Mong black chicken hotpot – Gio Ban Restaurant',2],['g_view','Sân gỗ ngắm biển mây – Nhà hàng Gió Bản','Cloud-sea terrace – Gio Ban Restaurant',3],['g_dusk','Nhà hàng Gió Bản lúc hoàng hôn','Gio Ban Restaurant at dusk',0],['g_menu','Thực đơn Nhà hàng Gió Bản','Gio Ban Restaurant menu',3],
+['h_view','Sân nhà hàng Hoa Ban nhìn ra núi','Hoa Ban Restaurant terrace facing the mountains',3],['h_gate','Cổng Nhà hàng – Homestay Hoa Ban','Hoa Ban Restaurant & Homestay gate',3],['h_food','Bàn đồ nướng tại Nhà hàng Hoa Ban','Grill table at Hoa Ban Restaurant',2],
+['m_dusk','Mỏm Cá Heo giữa sắc trời tím hồng','Dolphin Cliff under a pink-purple sky',1],['m_path','Mỏm Cá Heo – lối đá lên đỉnh và cây trên mỏm','Dolphin Cliff – stone path and lone tree on the rock',1],
+['am_sunset','Hoàng hôn trên Ameii Hill','Sunset over Ameii Hill',0],['am_hut','Ameii Hill – chòi gỗ trên đồi cỏ nhìn ra biển mây','Ameii Hill – wooden hut on the grassy hill over the sea of clouds',1],
+['sl_sunrise','Bình minh và biển mây trên Sống Lưng Khủng Long Háng Đồng','Sunrise and sea of clouds over the Háng Đồng Dinosaur Spine',0],
+['l_cafe','Cafe Làng Văn Hóa – góc check-in Tà Xùa','Lang Van Hoa Cafe – Ta Xua check-in corner',3],
+['tn_meadow','Thảo nguyên Tà Xùa – đồi xanh và hoa cánh bướm','Ta Xua grassland – green hills and cosmos flowers',0],['tn_clouds','Biển mây và ruộng bậc thang nhìn từ thảo nguyên Tà Xùa','Sea of clouds and terraced fields from the Ta Xua grassland',0],
+['cd_tree','Cây Cô Đơn bên dòng suối Sập','Lonely Tree beside Sap Stream',1],
+['dg_ridge','Đỉnh Gió – dải núi nhô lên trên biển mây','Wind Peak – ridge rising above the sea of clouds',0],['dg_balc','Biển mây nhìn từ ban công gỗ','Sea of clouds seen from a wooden balcony',0],
+['nd_path','Núi Đôi Thiếu Nữ – lối đá giữa hai đồi cỏ','Maiden Twin Mountains – stone path between two grassy hills',0],['nd_hill','Đường đá lên đồi cỏ xanh – Núi Đôi Thiếu Nữ','Stone path over the green hills – Maiden Twin Mountains',0],
+['cv_hill','Đồi Công Viên Mây – đồi cỏ nhìn ra biển mây','Cloud Park Hill – grassy hill facing the sea of clouds',0],['cv_stone','Đồi cỏ xanh phủ mây – Đồi Công Viên Mây','Green hill above the clouds – Cloud Park Hill',0],['cv_herd','Đàn ngựa và người dân bản địa trên đồi cỏ','Horses and local villagers on the grassy hill',3],
+['tt_center','Trung tâm Tà Xùa nhìn từ trên cao','Ta Xua town center from above',1],
+['cam1','Cam’s House – sân vườn hoa nhìn ra núi','Cam’s House – flower garden facing the mountains',3],['cam2','Cam’s House – sân vườn ngắm biển mây lúc hoàng hôn','Cam’s House – garden over the sea of clouds at dusk',0],['cam3','Bình minh và mây tràn qua cửa sổ phòng Cam’s House','Sunrise and drifting clouds from a Cam’s House window',3],['cam4','Cam’s House – phòng nghỉ nhìn ra biển mây','Cam’s House – guest room overlooking the clouds',3]];
+
+const COST=[['Vé bay khứ hồi Huế ↔ Hà Nội','Round-trip airfare Hue ↔ Hanoi',5000000],['Limousine khứ hồi Hà Nội ↔ Tà Xùa','Round-trip limousine Hanoi ↔ Ta Xua',650000],['Tối ngày 0 – Dragon Restaurant','Day 0 dinner – Dragon Restaurant',80000],['Cam’s House Homestay (2 đêm, 2 khách/phòng)','Cam’s House Homestay (2 nights, 2 guests/room)',650000],['Thào Coffee (ngày 1)','Thao Coffee (Day 1)',70000],['Trưa ngày 1 – Thào Cô Đơn','Day 1 lunch – Thao Co Don',275000],['Tối ngày 1 – Cánh Cam','Day 1 dinner – Canh Cam',225000],['Làng Văn Hóa Coffee (ngày 2)','Lang Van Hoa Coffee (Day 2)',70000],['Trưa ngày 2 – A Phủ','Day 2 lunch – A Phu',275000],['Tối ngày 2 – Gió Bản','Day 2 dinner – Gio Ban',225000],['Sáng ngày 3 – Homestay','Day 3 breakfast – Homestay',80000],['Trưa ngày 3 – Hoa Ban Bắc Yên','Day 3 lunch – Hoa Ban Bac Yen',200000],['Cà phê, đồ uống, tham quan khác','Coffee, beverages, other sightseeing',150000]];
+const RES=500000,FEE=650000;
+let lang='vi',day=0,gc=-1;const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const money=n=>n.toLocaleString(lang=='vi'?'vi-VN':'en-US')+(lang=='vi'?'đ':' VND');
+const ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 19l6-9 4 5 3-4 7 8z"/><circle cx="17" cy="6" r="2"/></svg>';
+/* one photo slot: real photo when SL has an IM key, otherwise a labelled neutral placeholder */
+function pic(k,ar='4/3',o={}){const s=SL[k],i=lang=='vi'?0:1,t=T[lang],nm=E(s[i]);
+if(s[2]&&IM[s[2]]){const tg=s[3]!='p'?`<span class="tg">${t.tg[s[3]]}</span>`:'';
+return `<figure class="fig" style="--ar:${ar};--op:${POS[s[2]]||'center'}">${tg}<img src="${IM[s[2]]}" alt="${nm}" loading="lazy"><figcaption>${nm}</figcaption></figure>`}
+return `<div class="fig nf" style="--ar:${ar}" role="img" aria-label="${nm}">${ICON}<span><b>${nm}</b>${NEEDS?`<small>${t.need}</small>`:''}</span></div>`}
+function render(){const t=T[lang],ix=lang=='vi'?1:2,L=lang=='vi'?0:1;
+document.documentElement.lang=lang;document.title='Cloudscape Travel – '+(lang=='vi'?'Tà Xùa 3N2Đ':'Ta Xua 3D2N');
+document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);
+const hv=IM.hero;$('#hsvg').style.display=hv?'none':'';$('#home').style.backgroundImage=hv?`url(${hv})`:'';
+$('#nv').innerHTML=NAV.map((a,i)=>`<a href="#${a}">${t.nav[i]}</a>`).join('');
+$('#usp').innerHTML=t.usp.map(u=>`<div class="card"><div class="b"><h3>${E(u[0])}</h3><p>${E(u[1])}</p></div></div>`).join('');
+const MAPS={3:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.007303586047!2d104.42050897503835!3d21.271178480439502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3133071a7b2ce0c9%3A0x7cc3f52bd5a8c7ab!2sAmeii%20Hill!5e0!3m2!1svi!2s!4v1797407501692!5m2!1svi!2s",6:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3717.7355319972467!2d104.41575197503846!3d21.28193378043154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3133070077c23d25%3A0x9fefeae4c59afa82!2zTsO6aSDEkMO0aQ!5e0!3m2!1svi!2s!4v1797407627114!5m2!1svi!2s",7:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14871.401980406217!2d104.41448878338252!3d21.27738477391011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313307005986d4db%3A0x8f9c10ee3d9a6da3!2zxJDhu5NpIE3DonkgR2FyZGVu!5e0!3m2!1svi!2s!4v1797408030591!5m2!1svi!2s",8:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1047.2522135493687!2d104.43197354394849!3d21.276844203514838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31330791de1f9fc1%3A0x2ca55e60c49e0cbd!2zVHJ1bmcgdMOibSB4w6MgVMOgIFjDuWE!5e0!3m2!1svi!2s!4v1797408179483!5m2!1svi!2s",0:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.1755850013324!2d104.52060288615546!3d21.264516180444346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313309cca4395891%3A0x92b6efe71693c3f2!2zVGjhuqNvIG5ndXnDqm4gVMOgIFjDuWE!5e0!3m2!1svi!2s!4v1797406843996!5m2!1svi!2s",5:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3717.620497591076!2d104.41459187503887!3d21.28648468042795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313307006eca269d%3A0x4a07414c880a8f56!2zxJDhu4luaCBnacOz!5e0!3m2!1svi!2s!4v1797406943317!5m2!1svi!2s",2:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3534.178914621813!2d104.5392681!3d21.2655343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313309b8ed609749%3A0xe15b31694e1aecab!2zQ8OieSBjw7QgxJHGoW4gVMOgIFjDuWE!5e1!3m2!1svi!2s!4v1797406723895!5m2!1svi!2s",4:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.2321519194475!2d104.46201077503947!3d21.304937280414673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3133076df05bc059%3A0x46487e6fd46b4b69!2zxJBp4buDbSBDaGVjay1pbiBT4buRbmcgTMawbmcgS2jhu6duZyBMb25nIC0gKFTDoCBYw7lhKSBIw6FuZyDEkOG7k25n!5e1!3m2!1svi!2s!4v1797405358699!5m2!1svi!2s",1:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3534.2545901837275!2d104.52777637503797!3d21.262381780445967!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313309d2874d98a3%3A0xffef5bea3ed4ddff!2zTeG7j20gQ8OhIEhlbw!5e1!3m2!1svi!2s!4v1797406628580!5m2!1svi!2s"};
+$('#dest').innerHTML=[4,1,2,0,5,3,6,7,8].map((i,n)=>{const d=t.dest[i],f=['dest4','dest1','dest2','dest0b','dest5','dest3','dest6','dest7','dest8'][n];return `<article class="card dc${f?' ft ft'+n:''}">${f?'<div class="fw">':''}${pic(f||'dest'+i,f?(n==0?'21/9':'16/9'):'16/9')}<div class="b"><h3>${E(d[0])}</h3><p>${E(d[1])}</p></div>${f?'</div>':''}${MAPS[i]?`<div class="dmap"><h3>${E(t.locT)}</h3><iframe src="${MAPS[i]}" title="${E(d[0])} – ${E(t.locT)}" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`:''}</article>`}).join('');
+$('#ovg').innerHTML=t.ov.map((o,i)=>`<article class="card ovc">${pic(['ov_d','ov_t','ov_s'][i],'16/10')}<div class="b"><p class="tm">${E(o[0])}</p><h3>${E(o[1])}</h3><p>${E(o[2])}</p></div></article>`).join('');
+$('#tabs').innerHTML=t.days.map((d,i)=>`<button role="tab" aria-selected="${i==day}" data-d="${i}">${d}</button>`).join('');
+$('#day').innerHTML=`<h3>${t.days[day]}: ${t.dt[day]}</h3><ol class="tl">`+DAYS[day].map(r=>{const p=r.split('|'),ks=(p[4]||'').split(',').filter(Boolean);return `<li><time>${p[0]}</time><b>${E(p[ix])}</b>${p[3]?`<small>${E(p[3])}</small>`:''}${ks.length?`<div class="ri">${ks.map(k=>pic(k)).join('')}</div>`:''}</li>`}).join('')+'</ol>';
+$('#camL').innerHTML=t.camL.map(x=>`<li>${E(x)}</li>`).join('');
+$('#camG').innerHTML=['cam_ext','cam_room','cam_balc','cam_cloud'].map(k=>pic(k)).join('');
+const DMAPS={dr:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3535.2989229015125!2d105.78090247503741!3d21.218830980478746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313503b636f883eb%3A0x88b9c2e529d0b143!2zUGjhu58gSMOgIG7hu5lpIHjGsGEgTmjDoCBow6BuZyBEcmFnb24gUmVzdGF1cmFudA!5e1!3m2!1svi!2s!4v1797408550576!5m2!1svi!2s",th:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.881459373839!2d104.4306009750386!3d21.27792148043423!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31330757fc554b05%3A0xf9219328edfd0560!2zVGjDoG8gQ29mZmVlIFTDoCBYw7lh!5e1!3m2!1svi!2s!4v1797408714812!5m2!1svi!2s",tcd:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3534.1574768714518!2d104.5354167750388!3d21.26642728044333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3133094eb26ded11%3A0x1cd422d611a143fe!2zVGjDoG8gQ8O0IMSQxqFu!5e1!3m2!1svi!2s!4v1797408890060!5m2!1svi!2s",cc:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.8526252068436!2d104.42294317503888!3d21.279121880433607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313307005e815259%3A0x35d30d58b66c1101!2zVGnhu4dtIE7GsOG7m25nIEPDoW5oIENhbQ!5e1!3m2!1svi!2s!4v1797409084973!5m2!1svi!2s",lvh:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.678196358034!2d104.41433607503882!3d21.286382180427985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313307002b91f5e9%3A0x22ccb5269b059d70!2zTMOgbmcgVsSDbiBIw7NhIENhZmUgVMOgIFjDuWE!5e1!3m2!1svi!2s!4v1797409269013!5m2!1svi!2s",ap:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.83258401865!2d104.42384187503906!3d21.279956180433036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31330700062907c1%3A0x8484f30980def879!2zTmjDoCBIw6BuZyBBIFBo4bun!5e1!3m2!1svi!2s!4v1797409366875!5m2!1svi!2s",gb:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.851075842889!2d104.43284372348973!3d21.27918639559238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3133077fe03aee13%3A0x5d25c9b950747809!2zSG9tZXN0YXkgR2nDsyBC4bqjbiBDYWZlIFTDoCBYw7lh!5e1!3m2!1svi!2s!4v1797409663028!5m2!1svi!2s",tm:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.9436646942195!2d104.41780757503841!3d21.275331580436024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313307b93803db67%3A0x9e34838c71afc5cf!2zVHLhuqFtIE3Donk!5e1!3m2!1svi!2s!4v1797409748102!5m2!1svi!2s",hb:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3534.6302746074603!2d104.42477817503753!3d21.246724780457765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3133070014f38a1f%3A0x6e30079e95415519!2zTmjDoCBow6BuZyBIb2EgQmFuIELhuq9jIFnDqm4!5e1!3m2!1svi!2s!4v1797409837681!5m2!1svi!2s"};
+$('#din').innerHTML=DIN.map(v=>`<article class="card dn" id="v-${v[0]}">${pic(v[5][0],'16/10')}${v[5].length>1?`<div class="dth">${v[5].slice(1).map(k=>pic(k,'1/1')).join('')}</div>`:''}<div class="b"><p class="tm">${E(v[3+L])}</p><h3>${E(v[1+L])}</h3>${v[6+L].length?`<ul class="mn" aria-label="${t.menuT}">${v[6+L].map(m=>`<li>${E(m)}</li>`).join('')}</ul>`:''}${v[8+L]?`<p class="nt">${E(v[8+L])}</p>`:''}</div>${DMAPS[v[0]]?`<div class="dmap"><h3>${E(t.locT)}</h3><iframe src="${DMAPS[v[0]]}" title="${E(v[1+L])} – ${E(t.locT)}" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`:''}</article>`).join('');
+const s=COST.reduce((a,c)=>a+c[2],0);
+$('#tb').innerHTML=COST.map(c=>`<tr><td>${E(c[ix-1])}</td><td>${money(c[2])}</td></tr>`).join('');
+$('#d1').textContent=money(s);$('#c1').textContent=t.c1+': '+money(RES);$('#c2').textContent=t.c2+': '+money(FEE);$('#gt').textContent=money(s+RES+FEE);$('#rt').textContent=money(s+FEE);
+$('#inc').innerHTML=t.inc.map(x=>`<li>${E(x)}</li>`).join('');$('#off').innerHTML=t.off.map(x=>`<li>${E(x)}</li>`).join('');
+$('#gtabs').innerHTML=[t.gall,...t.gcat].map((c,i)=>`<button role="tab" aria-selected="${i-1==gc}" data-c="${i-1}">${E(c)}</button>`).join('');
+const gi=GALI.filter(g=>IM[g[0]]&&(gc<0||g[3]==gc));
+$('#gal').innerHTML=gi.length?gi.map(g=>`<figure class="fig"><span class="tg">${t.gcat[g[3]]}</span><img src="${IM[g[0]]}" alt="${E(g[1+L])}" loading="lazy"><figcaption>${E(g[1+L])}</figcaption></figure>`).join(''):'';
+$('#gd').innerHTML=t.gd.map(g=>`<div class="card"><div class="b"><h3>${E(g[0])}</h3><p>${E(g[1])}</p></div></div>`).join('');
+document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==lang));
+if(typeof WX!=='undefined')WX.draw();renderCH();}
+document.addEventListener('click',e=>{const b=e.target.closest('button,img,a');if(!b)return;
+if(b.dataset.l){lang=b.dataset.l;render()}else if(b.dataset.d){day=+b.dataset.d;render()}else if(b.dataset.c!==undefined&&b.closest('#gtabs')){gc=+b.dataset.c;render()}else if(b.id=='bg')$('#nv').classList.toggle('open');else if(b.closest('#nv'))$('#nv').classList.remove('open');else if(b.tagName=='IMG'&&b.closest('.fig')){$('#lb img').src=b.src;$('#lb').showModal()}else if(b.closest('#lb'))$('#lb').close()});
+$('#f').addEventListener('submit',e=>{e.preventDefault();const f=e.target,t=T[lang],st=$('#st');
+if(!f.checkValidity()){st.textContent=t.err;f.reportValidity();return}
+const v=n=>f.elements[n].value.trim(),body=[t.fn+': '+v('n'),'Email: '+v('e'),t.fp+': '+v('p'),t.fg+': '+v('g'),t.fd+': '+v('d'),t.fm+': '+v('m')].join('\n');
+st.textContent=t.ok;location.href='mailto:cloudscape.booking@gmail.com?subject='+encodeURIComponent(t.sub)+'&body='+encodeURIComponent(body)});
+
+/* ===== live weather (Open-Meteo) ===== */
+const WX=(()=>{
+/* Coordinates: Google Maps pin of “Trung tâm Tà Xùa” (Ta Xua town centre, Bắc Yên, Sơn La) – the same place already embedded in the Destinations map (21.276844, 104.431973), rounded to 4 decimals. */
+const LAT=21.2768,LON=104.4320,TZ='Asia/Ho_Chi_Minh';
+const URL_='https://api.open-meteo.com/v1/forecast?latitude='+LAT+'&longitude='+LON+'&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone='+encodeURIComponent(TZ)+'&forecast_days=7&wind_speed_unit=kmh';
+let st='loading',data=null,upd=null,busy=false;
+const CL='<path d="M20 46h25a10 10 0 0 0 1.5-19.9A14 14 0 0 0 19.6 29 8.5 8.5 0 0 0 20 46z" fill="#cfd8d2" stroke="#8da093" stroke-width="2" stroke-linejoin="round"/>';
+const CLD='<path d="M20 46h25a10 10 0 0 0 1.5-19.9A14 14 0 0 0 19.6 29 8.5 8.5 0 0 0 20 46z" fill="#9fb0a6" stroke="#6f8276" stroke-width="2" stroke-linejoin="round"/>';
+const SUN=(x,y,r)=>`<g stroke="#e9a817" stroke-width="3" stroke-linecap="round"><circle cx="${x}" cy="${y}" r="${r}" fill="#f6c445"/>${[0,45,90,135,180,225,270,315].map(a=>{const c=Math.cos(a*Math.PI/180),s=Math.sin(a*Math.PI/180);return `<line x1="${(x+c*(r+4)).toFixed(1)}" y1="${(y+s*(r+4)).toFixed(1)}" x2="${(x+c*(r+8)).toFixed(1)}" y2="${(y+s*(r+8)).toFixed(1)}"/>`}).join('')}</g>`;
+const drops=(n,col)=>`<g stroke="${col}" stroke-width="3" stroke-linecap="round">${[0,1,2].slice(0,n).map(i=>`<line x1="${24+i*9}" y1="50" x2="${21+i*9}" y2="58"/>`).join('')}</g>`;
+const ICONS={
+sun:SUN(32,32,11),
+moon:'<path d="M42 40a16 16 0 0 1-18-24 17 17 0 1 0 18 24z" fill="#f3e3a5" stroke="#d9c06a" stroke-width="2" stroke-linejoin="round"/>',
+partly:SUN(24,24,8)+CL.replace('M20 46','M24 50').replace('h25','h25'),
+cloud:CL,
+fog:CL+'<g stroke="#8da093" stroke-width="3" stroke-linecap="round"><line x1="18" y1="52" x2="46" y2="52"/><line x1="24" y1="58" x2="50" y2="58"/></g>',
+dz:CL+drops(3,'#6aa7c8'),
+rain:CLD+drops(3,'#3f86b5'),
+snow:CL+'<g fill="#8fb8d6"><circle cx="24" cy="53" r="2.6"/><circle cx="33" cy="57" r="2.6"/><circle cx="42" cy="53" r="2.6"/></g>',
+ts:CLD+'<path d="M34 46l-7 10h6l-3 8 10-12h-6l4-6z" fill="#f6c445" stroke="#e9a817" stroke-width="1.5" stroke-linejoin="round"/>'
+};
+function info(c,day){
+ if(c===0||c===1)return{k:c?'c1':'c0',i:day?'sun':'moon'};
+ if(c===2)return{k:'c2',i:'partly'};
+ if(c===3)return{k:'c3',i:'cloud'};
+ if(c===45||c===48)return{k:'fog',i:'fog'};
+ if(c>=51&&c<=55)return{k:'dz',i:'dz'};
+ if(c===56||c===57)return{k:'frz',i:'dz'};
+ if(c>=61&&c<=65)return{k:'rain',i:'rain'};
+ if(c===66||c===67)return{k:'frz',i:'rain'};
+ if(c>=71&&c<=77)return{k:'snow',i:'snow'};
+ if(c>=80&&c<=82)return{k:'sh',i:'rain'};
+ if(c===85||c===86)return{k:'ssh',i:'snow'};
+ if(c===95)return{k:'ts',i:'ts'};
+ if(c===96||c===99)return{k:'tsh',i:'ts'};
+ return{k:'c3',i:'cloud'}}
+const svg=n=>`<svg viewBox="0 0 64 64" role="img" aria-hidden="true">${ICONS[n]}</svg>`;
+const staleHTML=t=>`<div class="card wxerr wxstale" role="alert"><div class="b"><svg viewBox="0 0 64 64" aria-hidden="true">${ICONS.cloud}<g stroke="#b3463b" stroke-width="4" stroke-linecap="round"><line x1="42" y1="12" x2="52" y2="22"/><line x1="52" y1="12" x2="42" y2="22"/></g></svg><p>${E(t.wxStale)}</p></div></div>`;
+const loc=()=>lang=='vi'?'vi-VN':'en-GB';
+const fmt=(o,d)=>new Intl.DateTimeFormat(loc(),Object.assign({timeZone:TZ},o)).format(d||new Date());
+const num=v=>Math.round(v);
+function clock(){const e=$('#wxClock');if(e)e.textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+fmt({hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}
+function draw(){
+ const t=T[lang],b=$('#wxBody');if(!b)return;
+ clock();$('#wxLoc').textContent=t.wxLoc;
+ const rb=$('#wxRef');rb.disabled=busy;rb.textContent=busy?t.wxRefing:t.wxRef;
+ $('#wxUpd').textContent=upd?t.wxUpd+' '+fmt({hour:'2-digit',minute:'2-digit',hourCycle:'h23'},upd):'';
+ if(!data){
+  b.innerHTML=st=='err'?`<div class="card wxerr" role="alert"><div class="b"><svg viewBox="0 0 64 64" aria-hidden="true">${ICONS.cloud}<g stroke="#b3463b" stroke-width="4" stroke-linecap="round"><line x1="42" y1="12" x2="52" y2="22"/><line x1="52" y1="12" x2="42" y2="22"/></g></svg><p>${E(t.wxErr)}</p></div></div>`
+  :`<div class="card wxload" role="status"><div class="b"><span class="wxspin" aria-hidden="true"></span><p>${E(t.wxLoad)}</p></div><div class="wxsk" aria-hidden="true"><i></i><i></i><i></i></div></div>`;
+  return}
+ const c=data.current,d=data.daily,ci=info(c.weather_code,c.is_day),w=t.wxc;
+ let h=(st=='stale'?staleHTML(t):'')+`<article class="card wxcur"><div class="b"><div class="wxmain"><div class="wxic">${svg(ci.i)}</div><div><h3>${E(t.wxCur)}</h3><p class="wxcond">${E(w[ci.k])}</p></div></div>
+ <div class="wxst"><div><small>${E(t.wxTemp)}</small><b>${num(c.temperature_2m)}°C</b></div><div><small>${E(t.wxHum)}</small><b>${num(c.relative_humidity_2m)}%</b></div><div><small>${E(t.wxWind)}</small><b>${num(c.wind_speed_10m)} km/h</b></div></div></div></article>
+ <article class="card wxfc"><div class="b"><h3>${E(t.wxFc)}</h3><div class="wxdays">`;
+ h+=d.time.slice(0,7).map((ds,i)=>{const dt=new Date(ds+'T00:00:00Z'),x=info(d.weather_code[i],1),p=d.precipitation_probability_max?d.precipitation_probability_max[i]:null;
+  const day=i==0?t.wxToday:new Intl.DateTimeFormat(loc(),{weekday:'short',timeZone:'UTC'}).format(dt),dm=new Intl.DateTimeFormat(loc(),{day:'numeric',month:'numeric',timeZone:'UTC'}).format(dt);
+  return `<div class="wxd"><div class="wxdn"><b>${E(day)}</b><span>${E(dm)}</span></div>${svg(x.i)}<p class="wxdc">${E(w[x.k])}</p><div class="wxdt"><strong>${num(d.temperature_2m_max[i])}°</strong><em>${num(d.temperature_2m_min[i])}°</em></div>${p==null?'':`<small class="wxdr">${E(t.wxRain)} ${num(p)}%</small>`}</div>`}).join('');
+ h+='</div></div></article>';
+ b.innerHTML=h;b.classList.toggle('wxbusy',busy)}
+function ok(j){const n=a=>Array.isArray(a)&&a.length>=7&&a.slice(0,7).every(v=>typeof v=='number'&&isFinite(v));
+ const c=j&&j.current,d=j&&j.daily;
+ return c&&[c.temperature_2m,c.relative_humidity_2m,c.wind_speed_10m,c.weather_code].every(v=>typeof v=='number'&&isFinite(v))&&d&&Array.isArray(d.time)&&d.time.length>=7&&n(d.weather_code)&&n(d.temperature_2m_max)&&n(d.temperature_2m_min)}
+async function load(){
+ if(busy)return;busy=true;if(!data)st='loading';draw();
+ const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),12000);
+ try{const r=await fetch(URL_,{signal:ctl.signal,cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);
+  const j=await r.json();if(!ok(j))throw new Error('Unexpected response');
+  data=j;st='ok';upd=new Date()}
+ catch(e){st=data?'stale':'err';console.warn('Weather fetch failed:',e)}
+ finally{clearTimeout(to);busy=false;draw()}}
+function init(){$('#wxRef').addEventListener('click',()=>load());
+ setInterval(clock,15000);setInterval(()=>{if(!document.hidden)load()},15*60*1000);load()}
+return{draw,init,load}})();
+
+/* ===== Cloud Hunting Guide (added section) ===== */
+const CHIM={"a": "assets/images/cloud_a.webp", "b": "assets/images/cloud_b.webp"};
+const CHI={
+ hum:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5A6 6 0 0 1 6 13.5C6 9.2 12 3 12 3z"/><path d="M9.5 14a2.6 2.6 0 0 0 2.5 2.4"/></svg>',
+ wind:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h10a2.5 2.5 0 1 0-2.4-3.2"/><path d="M3 13h15a2.5 2.5 0 1 1-2.4 3.2"/><path d="M3 17h7"/></svg>',
+ temp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></svg>',
+ wx:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 9.5a4.2 4.2 0 0 1 0 8.5z"/><path d="M17.5 4.5l.8-1.2M21 8l1.3-.6M13.5 3.5l-.2-1.4"/></svg>',
+ clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>',
+ sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18"/><path d="M7 18a5 5 0 0 1 10 0"/><path d="M12 6v2.5M4.9 9.9l1.8 1.8M19.1 9.9l-1.8 1.8"/></svg>',
+ car:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.5-5a2 2 0 0 1 1.9-1.4h7.2a2 2 0 0 1 1.9 1.4L19 16"/><rect x="3" y="16" width="18" height="3.5" rx="1.5"/><circle cx="7.5" cy="17.8" r=".6"/><circle cx="16.5" cy="17.8" r=".6"/></svg>',
+ warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5L2.5 20h19L12 3.5z"/><path d="M12 10v4.5M12 17.4v.1"/></svg>'};
+const CH={vi:{
+ eb:'Cẩm nang săn mây',t:'Hướng dẫn săn mây',sub:'Cách tăng cơ hội ngắm biển mây',
+ lead:'Săn mây phụ thuộc vào thời tiết, nhất là độ ẩm cao, nhiệt độ thấp và gió nhẹ. Những điều kiện này giúp mây hình thành và tích tụ trong các thung lũng, tạo nên hiện tượng biển mây tuyệt đẹp.',
+ chips:[['hum','Độ ẩm cao'],['temp','Nhiệt độ thấp'],['wind','Gió nhẹ']],
+ p1:'Biển mây Tà Xùa lúc bình minh',p2:'Đứng trên biển mây',
+ indT:'Hai chỉ số thời tiết quan trọng',
+ hum:{k:'Chỉ số 1',n:'Độ ẩm',v:'85–95%',vs:'trở lên',g0:'0%',g1:'100%',gl:'Khuyến nghị: 85–95% trở lên',b:['Độ ẩm cao làm tăng khả năng hình thành mây khi nhiệt độ phù hợp.','Thường đáng hy vọng sau những đợt mưa và vào các tháng lạnh.']},
+ wind:{k:'Chỉ số 2',n:'Tốc độ gió',v:'< 5',vs:'km/h',ok:['Gió nhẹ','Dưới khoảng 5 km/h giúp mây tập trung trong thung lũng.'],no:['Gió mạnh','Có thể làm mây tan, giảm cơ hội thấy biển mây dày.'],b:['Khuyến nghị: gió nhẹ, lý tưởng dưới khoảng 5 km/h.']},
+ stT:'Khi nào và kiểm tra thời tiết thế nào',
+ st:[['21:00','Khoảng 9 giờ tối hôm trước chuyến đi, mở một ứng dụng dự báo thời tiết đáng tin cậy.','clock'],['','Xem độ ẩm và tốc độ gió tại Tà Xùa.','wx'],['','Tìm độ ẩm từ 85–95% trở lên và gió nhẹ.','check'],['05:00','Nếu điều kiện khả quan, chuẩn bị khởi hành sớm khoảng 5 giờ sáng hôm sau.','car'],['Bình minh','Đến điểm ngắm mây phù hợp và đón bình minh.','sun']],
+ tipT:'Mẹo kiểm tra dự báo',tip:['Dùng Google Weather hoặc kết quả thời tiết trên Google Search để xem dự báo cho một vị trí cụ thể ở Tà Xùa.','Hãy kiểm tra dự báo cho điểm ngắm mây bạn định đến, thay vì chỉ dựa vào dự báo chung cho Tà Xùa.'],tipB:'Mở thời tiết Tà Xùa trên Google',
+ nT:'Lưu ý quan trọng',n:'Săn mây là một trải nghiệm của thiên nhiên và thời tiết có thể thay đổi bất ngờ. Độ ẩm cao và gió nhẹ là dấu hiệu thuận lợi nhưng không thể đảm bảo chắc chắn có biển mây. Hãy luôn kiểm tra dự báo mới nhất trước khi khởi hành và chuẩn bị cho thời tiết thay đổi.',
+ url:'https://www.google.com/search?q=th%E1%BB%9Di+ti%E1%BA%BFt+T%C3%A0+X%C3%B9a'},
+en:{
+ eb:'Cloud hunting guide',t:'Cloud Hunting Guide',sub:'How to Increase Your Chances of Seeing the Sea of Clouds',
+ lead:'Cloud hunting depends on the weather, especially high humidity, low temperatures and gentle winds. These conditions help clouds form and gather in the valleys, creating the beautiful sea-of-clouds phenomenon.',
+ chips:[['hum','High humidity'],['temp','Low temperature'],['wind','Gentle wind']],
+ p1:'The sea of clouds in Ta Xua at sunrise',p2:'Standing above the sea of clouds',
+ indT:'Two important weather indicators',
+ hum:{k:'Indicator 1',n:'Humidity',v:'85–95%',vs:'or higher',g0:'0%',g1:'100%',gl:'Recommended: 85–95% or higher',b:['High humidity increases the likelihood of cloud formation when the temperature is suitable.','Often promising after rainy periods and during colder months.']},
+ wind:{k:'Indicator 2',n:'Wind speed',v:'< 5',vs:'km/h',ok:['Gentle wind','Below about 5 km/h helps clouds stay concentrated in the valleys.'],no:['Strong wind','Can disperse the clouds and reduce the chance of a dense sea of clouds.'],b:['Recommended: gentle winds, ideally below approximately 5 km/h.']},
+ stT:'When and how to check the weather',
+ st:[['9:00 PM','At around 9:00 PM the night before your planned trip, open a reliable weather forecasting app.','clock'],['','Check the humidity and wind speed for Ta Xua.','wx'],['','Look for humidity of 85–95% or higher and gentle wind.','check'],['5:00 AM','If conditions look promising, get ready to leave early, around 5:00 AM the next morning.','car'],['Sunrise','Head to a suitable cloud-viewing spot and enjoy the sunrise.','sun']],
+ tipT:'Tip: check your exact viewpoint',tip:['Use Google Weather or the weather result in Google Search to check the forecast for a specific location in Ta Xua.','Check the forecast for your intended cloud-viewing spot rather than relying only on the general forecast for Ta Xua.'],tipB:'Open Ta Xua weather on Google',
+ nT:'Important note',n:'Cloud hunting is a natural experience, and weather conditions can change unexpectedly. High humidity and gentle winds are favorable indicators, but they cannot guarantee a sea of clouds. Always check updated forecasts before departure and be prepared for changing weather conditions.',
+ url:'https://www.google.com/search?q=weather+T%C3%A0+X%C3%B9a'}};
+function renderCH(){const c=CH[lang],ic=k=>`<span class="ch-ic">${CHI[k]}</span>`,fg=(k,ar,cap,pos)=>`<figure class="fig" style="--ar:${ar};--op:${pos}"><img src="${CHIM[k]}" alt="${cap}" loading="lazy"><figcaption>${cap}</figcaption></figure>`;
+$('#chRoot').innerHTML=`<div class="ch-top"><div><p class="eb">${c.eb}</p><h2>${c.t}<span class="ch-sub">${c.sub}</span></h2><p class="ch-lead">${c.lead}</p><ul class="ch-chips">${c.chips.map(x=>`<li>${ic(x[0])}${x[1]}</li>`).join('')}</ul></div><div class="ch-pics">${fg('a','3/2',c.p1,'50% 60%')}${fg('b','16/9',c.p2,'70% 55%')}</div></div>
+<h3 class="ch-h">${c.indT}</h3><div class="ch-ind" style="margin-top:18px">
+<article class="ch-card"><div class="ch-hd">${ic('hum')}<div><span class="ch-k">${c.hum.k}</span><h3>${c.hum.n}</h3></div></div><div class="ch-val">${c.hum.v}<small>${c.hum.vs}</small></div><div><div class="ch-gauge" role="img" aria-label="${c.hum.gl}"><i style="left:85%;right:0"></i></div><div class="ch-gl"><span>${c.hum.g0}</span><span>${c.hum.gl}</span><span>${c.hum.g1}</span></div></div><ul>${c.hum.b.map(x=>`<li>${x}</li>`).join('')}</ul></article>
+<article class="ch-card"><div class="ch-hd">${ic('wind')}<div><span class="ch-k">${c.wind.k}</span><h3>${c.wind.n}</h3></div></div><div class="ch-val">${c.wind.v}<small>${c.wind.vs}</small></div><div class="ch-vs"><div class="ok"><b>${c.wind.ok[0]}</b>${c.wind.ok[1]}</div><div class="no"><b>${c.wind.no[0]}</b>${c.wind.no[1]}</div></div><ul>${c.wind.b.map(x=>`<li>${x}</li>`).join('')}</ul></article></div>
+<h3 class="ch-h">${c.stT}</h3><ol class="ch-steps">${c.st.map((s,i)=>`<li><span class="n">${i+1}</span><span class="tm">${s[0]||ic(s[2])}</span><p>${s[1]}</p></li>`).join('')}</ol>
+<div class="ch-tip">${ic('wx')}<div><h3>${c.tipT}</h3><p>${c.tip[0]}</p><p>${c.tip[1]}</p></div><a class="btn" href="${c.url}" target="_blank" rel="noopener">${c.tipB}</a></div>
+<div class="ch-note" role="note">${CHI.warn}<div><strong>${c.nT}</strong><p>${c.n}</p></div></div>`}
+
+render();
+WX.init();
+</script></body></html>
